@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="FormPayment" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="37adeeae-82bf-4625-b4be-f770a4ecfac4">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<subDataset name="Dataset1" uuid="4523bdb3-4088-497d-87cf-a0a21895208a">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+		<queryString>
+			<![CDATA[]]>
+		</queryString>
+		<field name="caNo" class="java.lang.String"/>
+		<field name="money" class="java.lang.Double"/>
+		<field name="dateTimes" class="java.lang.String"/>
+		<field name="barCode" class="java.lang.String"/>
+		<field name="qrCode" class="java.lang.String"/>
+	</subDataset>
+	<parameter name="Logo" class="java.lang.String"/>
+	<parameter name="CSLogo" class="java.lang.String"/>
+	<parameter name="formPaymentData" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<title>
+		<band height="100" splitType="Stretch">
+			<image>
+				<reportElement x="22" y="6" width="219" height="70" uuid="ccc85302-dcec-4473-b04e-5e35d3c3bc68"/>
+				<imageExpression><![CDATA[$P{Logo}]]></imageExpression>
+			</image>
+			<line>
+				<reportElement mode="Transparent" x="20" y="90" width="520" height="1" uuid="122c3025-bf1c-43c2-a942-fb5067a7eff7"/>
+			</line>
+		</band>
+	</title>
+	<detail>
+		<band height="602" splitType="Stretch">
+			<componentElement>
+				<reportElement x="20" y="4" width="525" height="450" uuid="50061997-0e76-4a0d-aa9b-e47f38b5228c"/>
+				<jr:list xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd" printOrder="Vertical">
+					<datasetRun subDataset="Dataset1" uuid="446df617-bb45-4edb-93e4-deb7ab076c64">
+						<dataSourceExpression><![CDATA[$P{formPaymentData}]]></dataSourceExpression>
+					</datasetRun>
+					<jr:listContents height="450" width="525">
+						<rectangle radius="8">
+							<reportElement x="26" y="7" width="242" height="80" backcolor="#F74434" uuid="485ec404-299b-45fd-bbc8-ba3825c39eac"/>
+							<graphicElement>
+								<pen lineWidth="0.0" lineColor="#FFFFFF"/>
+							</graphicElement>
+						</rectangle>
+						<rectangle radius="20">
+							<reportElement x="35" y="29" width="224" height="35" backcolor="#FAD4AF" uuid="d1387fc8-55af-4860-b93a-972bbd46139a"/>
+							<graphicElement>
+								<pen lineColor="#F5BF90"/>
+							</graphicElement>
+						</rectangle>
+						<staticText>
+							<reportElement x="35" y="22" width="224" height="48" uuid="b458e199-aa0f-4498-a1e2-b8050e89386a"/>
+							<textElement textAlignment="Center" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="33" isBold="true"/>
+							</textElement>
+							<text><![CDATA[ชำระค่าไฟฟ้าวางบิล]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="13" y="133" width="98" height="28" uuid="216e8c0d-69f4-49c2-9908-12ee97766852"/>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<text><![CDATA[บัญชีแสดงสัญญา]]></text>
+						</staticText>
+						<textField textAdjust="StretchHeight" isBlankWhenNull="false">
+							<reportElement x="111" y="133" width="84" height="28" uuid="093218e1-a08d-4026-8ad1-6238496e1b4e"/>
+							<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{caNo}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="195" y="133" width="64" height="28" uuid="2745d74c-9903-4f0a-a8cb-9702f90bdb15">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Center" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<text><![CDATA[จำนวนเงิน]]></text>
+						</staticText>
+						<textField textAdjust="StretchHeight" pattern="#,##0.00#;#,##0.00#-" isBlankWhenNull="false">
+							<reportElement x="258" y="133" width="77" height="28" uuid="7a09ee34-16f0-49a4-a11d-9212c874b020"/>
+							<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{money}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="335" y="133" width="28" height="28" uuid="9a3b0106-0ffa-495a-b244-1b087e5591e3">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<text><![CDATA[บาท]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="13" y="166" width="224" height="28" uuid="df1c0d8e-ba2f-4363-8a6b-bd93cbba47ed">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<text><![CDATA[โปรดนำ QR Code ไปชำระภายในวันที่]]></text>
+						</staticText>
+						<textField textAdjust="StretchHeight" isBlankWhenNull="false">
+							<reportElement x="237" y="166" width="138" height="28" uuid="b921ee13-b866-44dd-a2c2-3b3d58e619a6"/>
+							<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<textFieldExpression><![CDATA[$F{dateTimes}]]></textFieldExpression>
+						</textField>
+						<staticText>
+							<reportElement x="13" y="199" width="342" height="28" uuid="cba91d43-3302-40f3-a63e-a0e004382fff">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="20" isBold="true"/>
+							</textElement>
+							<text><![CDATA[เคานเตอรเซอรวิส (ยอดชำระไมเกิน 30,000 บาท/รายการ)
+]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="13" y="243" width="302" height="28" forecolor="#F52916" uuid="8e242cd1-3f91-40a3-9cef-fdfe5d9b5dd3">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="21" isBold="true"/>
+							</textElement>
+							<text><![CDATA[**บริการชำระคาไฟฟาบางบิล :]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="13" y="271" width="390" height="28" forecolor="#F52916" uuid="dbe319f1-1ff7-4786-bb08-2a5660b785ab">
+								<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+							</reportElement>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="21" isBold="true"/>
+							</textElement>
+							<text><![CDATA[การไฟฟานครหลวงจะไดรับขอมูลการชำระเงินในวันทำการถัดไป **]]></text>
+						</staticText>
+						<staticText>
+							<reportElement x="35" y="349" width="320" height="21" uuid="f559c4bc-9e94-45d4-ab63-b5be086d3776"/>
+							<textElement textAlignment="Left" verticalAlignment="Middle">
+								<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+							</textElement>
+							<text><![CDATA[**การชำระดวยBarcodeบนโทรศัพทกรุณาปรับหนาจอเปนแนวนอน]]></text>
+						</staticText>
+						<componentElement>
+							<reportElement stretchType="RelativeToBandHeight" x="120" y="374" width="300" height="50" uuid="6ef5da38-62d9-4bee-8ad0-4f29475516cf"/>
+							<jr:Code128 moduleWidth="1.0">
+								<jr:codeExpression><![CDATA[$F{barCode}.replace( " ", "\r\n")]]></jr:codeExpression>
+							</jr:Code128>
+						</componentElement>
+						<componentElement>
+							<reportElement stretchType="RelativeToBandHeight" x="366" y="7" width="154" height="128" uuid="b096bad9-ed47-4591-86ed-0ba4873d3c69">
+								<property name="com.jaspersoft.studio.unit.margin" value="cm"/>
+							</reportElement>
+							<jr:QRCode>
+								<jr:codeExpression><![CDATA[$F{qrCode}.replace( " ", "\r\n")]]></jr:codeExpression>
+							</jr:QRCode>
+						</componentElement>
+					</jr:listContents>
+				</jr:list>
+			</componentElement>
+			<image>
+				<reportElement x="166" y="480" width="229" height="89" uuid="ba0892e1-bbb3-4a92-bf09-3b929be90ad6"/>
+				<imageExpression><![CDATA[$P{CSLogo}]]></imageExpression>
+			</image>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="57" splitType="Stretch">
+			<line>
+				<reportElement x="10" y="23" width="534" height="1" uuid="60fd43cf-52f7-4bed-9fa9-c11df93db3c4"/>
+			</line>
+			<textField>
+				<reportElement x="499" y="25" width="44" height="28" uuid="960a1cb4-e613-4238-88d9-d64e1230efb0"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["1/1"]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+</jasperReport>

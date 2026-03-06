@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report04-01" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="524b7a18-e9a2-456b-8ff5-f60583a4fabd">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="Logo" class="java.lang.String"/>
+	<parameter name="copyTxtEv" class="java.lang.String"/>
+	<parameter name="installEv1" class="java.lang.String"/>
+	<parameter name="dateEv1" class="java.lang.String"/>
+	<parameter name="monthEv1" class="java.lang.String"/>
+	<parameter name="yearEv1" class="java.lang.String"/>
+	<parameter name="meaAuthEv01" class="java.lang.String"/>
+	<parameter name="bpNameEv1" class="java.lang.String"/>
+	<parameter name="stdAddrEv" class="java.lang.String"/>
+	<parameter name="authPer02Ev2" class="java.lang.String"/>
+	<parameter name="dataSetReport04-01" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="143">
+			<image>
+				<reportElement x="218" y="20" width="125" height="119" uuid="c4b419ee-0609-474e-819f-a5fae195ac25"/>
+				<imageExpression><![CDATA[$P{Logo}]]></imageExpression>
+			</image>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="430" y="33" width="100" height="30" uuid="0ab07a4c-f9c2-4ada-9fa0-7f97bbf60bed"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{copyTxtEv}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="64" splitType="Stretch">
+			<staticText>
+				<reportElement x="150" y="2" width="260" height="27" uuid="06e87c61-ab7f-463a-9ef8-0856100497f2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="19" isBold="true"/>
+				</textElement>
+				<text><![CDATA[บันทึกข้อตกลงเพิ่มเติมแก้ไข]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="40" y="30" width="480" height="27" forecolor="#000000" uuid="5e3780d0-5674-40c3-87c0-f38a6cacb1c0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="19" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["สัญญาซื้อขายไฟฟ้าสำหรับผู้ใช้ไฟฟ้ารายใหญ่ เลขที่เครื่องวัดฯ "+$P{installEv1}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="594" splitType="Stretch">
+			<staticText>
+				<reportElement x="59" y="5" width="490" height="22" uuid="212c85f2-56a6-43c8-9d44-84d6b578366f"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[บันทึกข้อตกลงฯ ฉบับนี้ทำขึ้น ณ ที่ทำการการไฟฟ้านครหลวง อาคารวัฒนวิภาส เลขที่ ๑๑๙๒ ถนนพระรามที่ ๔ ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="138" width="510" height="22" uuid="954099eb-a3f6-4520-9b2f-098a8489531f">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[แนบ ท้ายสัญญานี้ ซึ่งต่อไปในสัญญานี้เรียกว่า “ผู้ซื้อ” อีกฝ่ายหนึ่ง]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="59" y="183" width="480" height="22" uuid="a3615e27-924f-48cf-9027-ae7401637c4a"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ด้วยคณะกรรมการกำกับกิจการพลังงาน ในการประชุม ครั้งที่ ๕๐/๒๕๖๓ (ครั้งที่ ๖๙๓) เมื่อวันที่ ๙ กันยายน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="207" width="510" height="22" uuid="60fb2b8d-e8e5-42dc-bffa-066a3d990657"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[๒๕๖๓ มีมติเห็นชอบหลักเกณฑ์การจัดทำข้อกำหนดทางด้านเทคนิค การจัดการระบบจำหน่ายไฟฟ้าสำหรับสถานีอัด]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="230" width="510" height="22" uuid="11961c71-d6b3-4105-83e5-e05652b955f0"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ประจุไฟฟ้าเงื่อนไขการบริหารจัดการแบบ Low Priority (มีความสำคัญลำดับรอง) และมาตรฐานสัญญาการให้บริการ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="253" width="510" height="22" uuid="9acd7a49-006f-4a41-9029-d56869afd397"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ระหว่างการไฟฟ้าฝ่ายจำหน่ายกับผู้ให้บริการสถานีอัดประจุไฟฟ้าที่มีความประสงค์ใช้ อัตราพิเศษตามมติ กพช. เมื่อ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="276" width="510" height="22" uuid="cb92b28d-6a87-4d45-8580-bd0059842b33"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[วันที่ ๑๙ มีนาคม ๒๕๖๓ ให้ใช้สัญญามาตรฐานของการไฟฟ้าฝ่ายจำหน่าย โดยระบุเงื่อนไขเพิ่มเติมสำหรับผู้ให้บริการ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="299" width="510" height="22" uuid="9971412a-15cb-4057-99c5-20a6f653dacf"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[สถานีอัดประจุไฟฟ้าฯ ดังนั้น ผู้ซื้อ และผู้ขายจึงตกลงทำบันทึกข้อตกลงเพิ่มเติมแก้ไขสัญญาซื้อขายไฟฟ้าสำหรับผู้ใช้ไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="234" y="322" width="306" height="22" uuid="c7bcb5b7-a579-4d93-babb-a1746ce9bd16">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ซึ่งต่อไปในบันทึกข้อตกลงเพิ่มเติมแก้ไข สัญญาฯ นี้เรียกว่า สัญญาเดิม]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="344" width="114" height="22" uuid="3441615f-1aea-4020-846e-e255f2aadab4">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[โดยมีข้อความดังต่อไปนี้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="380" width="510" height="56" uuid="bb4bb27a-5a31-4025-80fb-961ce0c1e3fc"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑. ข้อกำหนดทางด้านเทคนิค การจัดการระบบจำหน่ายไฟฟ้าสำหรับสถานีอัดประจุไฟฟ้า เงื่อนไขการบริหารจัดการ  แบบ Low Priority (มีความสำคัญลำดับรอง)									๑.๑ นิยาม]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="436" width="510" height="136" uuid="5f279ffb-35d7-4d99-a176-0737b7484354"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	๑) การจัดการระบบจำหน่ายไฟฟ้าสำหรับรองรับการบริหารจัดการโหลดของสถานีอัดประจุไฟฟ้าแบบ Low Priority หมายถึง การสั่งลดหรือตัดการใช้ไฟฟ้า ของสถานีอัดประจุไฟฟ้า กรณีเกิดข้อจำกัดทางเทคนิค ของระบบ จำหน่ายไฟฟ้า รวมถึงกรณีการผลิตไฟฟ้าที่มีต้นทุนสูง เช่น กรณีเดินเครื่องโรงไฟฟ้าด้วยน้ำมันดีเซล หรือน้ำมันเตา
+	๒) สถานีอัดประจุไฟฟ้า หมายถึง สถานีอัดประจุไฟฟ้าสาธารณะเพื่อบริการประชาชนทั่วไปโดยมิได้         มีวัตถุประสงค์เพื่อกลุ่มบุคคลใดบุคคลหนึ่งโดยเฉพาะ
+	๓) อุปกรณ์ไฟฟ้าสำหรับสถานีอัดประจุไฟฟ้า หมายถึง เครื่องอัดประจุ ระบบสื่อสาร และแสงสว่างรวม ถึงระบบอื่นๆ เท่าที่จำเป็นต่อการอัดประจุไฟฟ้า]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="322" width="210" height="22" forecolor="#000000" uuid="9f8d0610-ccf7-4747-89a0-84be1abed23f">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["รายใหญ่เลขที่เครื่องวัดฯ  "+$P{installEv1}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="27" width="518" height="22" uuid="ed5b31bf-2789-4f8a-9b22-6a1ef73e1ae0">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร เมื่อวันที่ "+$P{dateEv1}+" "+$P{monthEv1}+" "+$P{yearEv1}+" ระหว่างการไฟฟ้านครหลวง"]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="50" width="518" height="22" forecolor="#000000" uuid="b7d27586-7d76-4d80-9aa8-3f905e8c2654">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["โดย "+$P{meaAuthEv01}+" ตำแหน่ง"+".........................................."+" ผู้รับมอบอำนาจ ซึ่งต่อไปในสัญญานี้ เรียกว่า “ผู้ขาย”"]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="72" width="518" height="22" forecolor="#000000" uuid="388f4cb5-ffb8-4480-9da1-8b1704fd855d">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ฝ่ายหนึ่ง กับ "+$P{bpNameEv1}+" ซึ่งจดทะเบียนเป็นนิติบุคคล ณ..............................................."+" สำนักงานแห่งใหญ่"]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="94" width="518" height="22" forecolor="#000000" uuid="d89a2472-d600-4624-bab8-2a80f28b78cb">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ตั้งอยู่ "+$P{stdAddrEv}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="30" y="116" width="518" height="22" forecolor="#000000" uuid="3dc1cf37-78f1-43f0-8f57-35709c2c8d26">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["โดย "+$P{authPer02Ev2}+" ผู้รับมอบอำนาจ ตามหนังสือมอบอำนาจ ลงวันที่ "+".................................................."]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

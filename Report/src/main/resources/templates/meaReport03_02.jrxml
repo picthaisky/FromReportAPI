@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report03-02" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e3fb5c70-40fb-47e9-8c1d-f0c6faeab97a">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<pageHeader>
+		<band height="31">
+			<staticText>
+				<reportElement x="263" y="3" width="33" height="25" uuid="7faca636-b39c-4384-bc91-94abc6f5278d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๒]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="714" splitType="Stretch">
+			<staticText>
+				<reportElement x="36" y="97" width="492" height="98" uuid="db9a69f9-0f68-4b64-8d06-f6602ff4dca1"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	      กรณีเกิดเหตุขัดข้องอันเนื่องจากเหตุสุดวิสัย ผู้ขายจะรีบแจ้งให้ผู้ซื้อทราบโดยไม่ชักช้าถึงเหตุขัดข้อง ผลกระทบและระยะเวลา ในการแก้ไขปัญหาจากเหตุดังกล่าว
+	      “เหตุสุดวิสัย” หมายความว่า เหตุใด ๆ อันจะเกิดขึ้นก็ดี จะให้ผลพิบัติก็ดี เป็นเหตุที่ไม่อาจป้องกันได้ แม้ทั้งบุคคล ผู้ต้องประสบ หรือใกล้จะต้องประสบเหตุนั้น จะได้จัดการระมัดระวังตามสมควร อันพึงคาดหมายได้ จาก บุคคลในฐานะและภาวะเช่นนั้น]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="193" width="346" height="21" uuid="381cd384-7e10-48f6-86df-cb60440539f0"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๒. ชนิดและขอบเขตการซื้อขาย]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="214" width="492" height="496" uuid="3acf4834-bd3d-41bd-8ee4-64ca01731aba"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	๒.๑ ผู้ขาย เป็นผู้กําหนดคุณลักษณะ ความถี่ ระบบแรงดันไฟฟ้า และขนาดการใช้ไฟฟ้า เพื่อความมั่นคงใน
+ระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้า
+	๒.๒ ผู้ขายเป็นผู้กําหนดขนาด คุณลักษณะจํานวน และตําแหน่งที่จะติดตั้งมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า
+ตามมาตรฐานของผู้ขาย เพื่อความสะดวกในการจดหน่วยไฟฟ้า การตรวจสอบ การเปลี่ยนแปลงแก้ไข การซ่อมและ
+การบํารุงรักษา
+	๒.๓ หากผู้ซื้อใช้ไฟฟ้าเกินขนาดตามที่ผู้ขายกําหนดไว้ในข้อ ๒.๑ หรือข้อ ๒.๒ ผู้ซื้อมีหน้าที่ต้องขอเพิ่มขนาด
+มิเตอร์หรือเครื่องวัดหน่วยไฟฟ้าให้เพียงพอกับขนาดการใช้ไฟฟ้า ในกรณีที่ผู้ขายแจ้งให้ผู้ซื้อขอเพิ่มขนาดมิเตอร์หรือ
+เครื่องวัดหน่วยไฟฟ้า แต่ผู้ซื้อไม่มาติดต่อขอเพิ่มพร้อมชําระค่าบริการภายในวันเวลาที่กําหนด ผู้ขายมีอํานาจในการ
+ดําเนินการเพื่อให้เกิดความปลอดภัยของผู้ซื้อ และผู้ซื้อต้องรับผิดชอบค่าใช้จ่ายต่างๆรวมทั้งค่าเสียหายที่อาจเกิดขึ้น
+	๒.๔ กรณีที่ผู้ซื้อมีความประสงค์ที่จะใช้เครื่องกําเนิดไฟฟ้าของตนเองหรือติดตั้งเครื่องกําเนิดไฟฟ้าสํารอง ต่อ
+ขนานเข้ากับระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้าของผู้ขาย ผู้ซื้อต้องแจ้งความประสงค์ให้ผู้ขายทราบ และจะต้อง
+ได้รับอนุญาตเป็นหนังสือ และหรือทําสัญญาจากผู้ขายก่อนทุกครั้ง ทั้งนี้ เพื่อป้องกันมิให้เกิดอันตรายและความ
+เสียหายแก่ระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้าของผู้ขาย และรบกวนการใช้ไฟฟ้าของผู้ซื้อรายอื่น หากผู้ซื้อไม่
+แจ้งและหรือได้รับอนุญาตเป็นหนังสือจากผู้ขายก่อนดําเนินการเมื่อเกิดความเสียหายต่อผู้ขาย หรือผู้ซื้อรายอื่นๆ หรือ
+บุคคลอื่น ผู้ซื้อต้องยินยอมรับผิดชอบและชําระค่าเสียหายเนื่องจากเหตุดังกล่าว
+	๒.๕ กรณีที่ผู้ขายเห็นเป็นการจําเป็นหรือสมควรจะหยุด หรือลดการส่งพลังงานไฟฟ้า เพื่อปฏิบัติงานตามแผน
+เป็นการชั่วคราว ผู้ขายจะแจ้งวันเวลาดับไฟฟ้าให้แก่ผู้ซื้อทราบทางสื่อมวลชน หรือเครื่องขยายเสียง หรือปิดประกาศ
+ให้ทราบล่วงหน้าอย่างน้อย ๓ (สาม) วันทําการก่อนการดับไฟหรือเป็นไปตามระยะเวลาที่กําหนดไว้ในมาตรฐาน
+คุณภาพการให้บริการที่ผู้ขายประกาศใช้ในขณะนั้นเว้นแต่ในกรณีฉุกเฉิน
+	๒.๖ ผู้ซื้อจะปฏิบัติตามข้อบังคับ ระเบียบ คําสั่ง หลักเกณฑ์ วิธีปฏิบัติ และประกาศของผู้ขายที่เกี่ยวกับการ
+ใช้ไฟฟ้าทุกประการ และที่เปลี่ยนแปลงแก้ไขหรือตราขึ้นใหม่ และให้แสดง ณ ที่ทําการของผู้ขาย
+	๒.๗ ในกรณีที่ผู้ซื้อของดใช้ไฟฟ้าเป็นการชั่วคราวหรือบอกเลิกการใช้ไฟฟ้า ผู้ขายอาจไม่ดําเนินการให้ตามที่ผู้
+ซื้อร้องขอก็ได้ หากปรากฏว่ามีผู้ครอบครองสถานที่ใช้ไฟฟ้ายืนยันเป็นหนังสือตามแบบที่ผู้ขายกําหนดว่าต้องการใช้
+ไฟฟ้าต่อไป
+	๒.๘ ผู้ขายสงวนสิทธิงดจ่ายไฟฟ้าให้ผู้ซื้อ เมื่อปรากฏว่าการใช้ไฟฟ้าของผู้ซื้อรบกวนการใช้ไฟฟ้าของรายอื่น
+เช่น ทําให้แรงดันตก แรงดันกระเพื่อม ไฟฟ้าดับ ไฟฟ้าดับชั่วขณะ (ไฟกะพริบ) หรือสร้างความถี่รบกวนการใช้ไฟฟ้า
+ฯลฯ ซึ่งหากมีความเสียหายเกิดขึ้นไม่ว่ากรณีใดๆ ผู้ซื้อต้องรับผิดชอบในความเสียหายนั้น]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="1" width="492" height="40" uuid="a827121e-1e58-494e-a482-e7d225bd46f5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๑.๔ ผู้ขายมีหน้าที่ให้บริการไฟฟ้าไม่ต่ำกว่ามาตรฐานทางวิศวกรรมในการประกอบกิจการไฟฟ้าและมาตรฐาน คุณภาพการให้บริการในการประกอบกิจการไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="40" width="492" height="60" uuid="28a58e11-7831-4805-aaff-9c59a218f967"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	      กรณีเกิดเหตุขัดข้องกับการให้บริการไฟฟ้าจนเป็นเหตุให้ผู้ซื้อไม่สามารถใช้ไฟฟ้าได้ตามปกติ ผู้ขายมี หน้าที่ต้องดําเนินการแก้ไขให้ใช้บริการได้ภายในกําหนดระยะเวลาตามมาตรฐานคุณภาพการให้บริการในการประกอบ กิจการไฟฟ้า]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="57">
+			<staticText>
+				<reportElement x="33" y="18" width="230" height="20" uuid="768eeb99-1b78-49ec-99ff-5f50ff0f0968">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement positionType="FixRelativeToBottom" x="301" y="18" width="225" height="20" uuid="37ba2a57-081e-49da-b590-bfb55b6ac327">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

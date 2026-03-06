@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Blank_A4" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="53c33af4-e137-434e-865a-e68caeb61c5b">
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="Dataset1" uuid="80e61c38-d931-46a8-bcbd-7d2b4afa4f09">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+		<queryString>
+			<![CDATA[]]>
+		</queryString>
+		<field name="buildingNo" class="java.lang.String"/>
+		<field name="floorNo" class="java.lang.String"/>
+		<field name="zoneNo" class="java.lang.String"/>
+		<field name="roomNo" class="java.lang.String"/>
+		<field name="usageSize" class="java.lang.String"/>
+		<field name="setupCost" class="java.lang.Double"/>
+		<field name="insurance" class="java.lang.Double"/>
+	</subDataset>
+	<parameter name="doc_Number" class="java.lang.String"/>
+	<parameter name="doc_Date" class="java.lang.String"/>
+	<parameter name="doc_Title" class="java.lang.String"/>
+	<parameter name="doc_ToName" class="java.lang.String"/>
+	<parameter name="doc_Attact_File" class="java.lang.String"/>
+	<parameter name="doc_Ref" class="java.lang.String"/>
+	<parameter name="doc_MeterSize" class="java.lang.String"/>
+	<parameter name="doc_Address" class="java.lang.String"/>
+	<parameter name="doc_Cost" class="java.lang.Double"/>
+	<parameter name="doc_Insurance" class="java.lang.Double"/>
+	<parameter name="doc_SubmisDate" class="java.lang.String"/>
+	<parameter name="doc_ReceiptNo" class="java.lang.String"/>
+	<parameter name="useElectName" class="java.lang.String"/>
+	<parameter name="electAddress" class="java.lang.String"/>
+	<parameter name="meterSizeAll" class="java.lang.String"/>
+	<parameter name="centerLoadSize" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="82" splitType="Stretch">
+			<image>
+				<reportElement x="230" y="0" width="110" height="82" uuid="0d24d112-ef9f-4976-a960-5bc70142df0a"/>
+				<imageExpression><![CDATA["รูปภาพ1.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="206" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="10" width="230" height="20" uuid="50df1f82-6ab9-47a0-b84e-ab7738c071c2"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ที่	" + $P{doc_Number}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="10" width="179" height="70" uuid="83939fe1-93c3-4bfc-819d-8cbf118f194e"/>
+				<textElement verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<text><![CDATA[การไฟฟ้านครหลวง
+อาคารวัฒนวิภาส เลขที่ 1192
+ถนนพระรามที่ 4 แขวงคลองเตย
+เขตคลองเตย กรุงเทพมหานคร 10110
+]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="235" y="80" width="100" height="18" uuid="acaa17bd-3930-4288-8062-758cef2dfc8d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{doc_Date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="110" width="230" height="20" uuid="29081a02-a03e-425e-bba6-e8e8a545aba5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["เรื่อง	" + $P{doc_Title}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="131" width="230" height="20" uuid="65f8d682-3aa7-4e15-b55d-531846595111"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["เรียน	" + $P{doc_ToName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="179" width="230" height="20" uuid="415732bf-3a09-4231-90a1-d13e1b14cc18"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["สิ่งที่แนบมาด้วย	" + $P{doc_Attact_File}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="155" width="230" height="20" uuid="acc2acd3-5b67-4203-8122-111b7f62fc08"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["อ้างถึง	" + $P{doc_Ref}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="306" splitType="Stretch">
+			<textField>
+				<reportElement x="1" y="2" width="554" height="40" uuid="0d609f75-108f-4754-a0b6-252d0adb597b"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["	ตามหนังสือที่อ้างถึง มีความประสงค์ให้ประมาณราคาค่าใช้จ่ายในการติดตั้งเครื่องวัดหน่วยไฟฟ้า ในนาม" + $P{doc_ToName} + "ขนาด " + $P{doc_MeterSize} + " สำหรับ " + $P{doc_Address} + " นั้น"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="20" y="43" width="534" height="17" uuid="6cd7531e-5203-4a75-905b-34207300a9e5"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["1	ค่าบริการการขอใช้ไฟฟ้า (รวมภาษีมูลค่าเพิ่มแล้ว)			" + $P{doc_Cost}	+ " บาท"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="20" y="61" width="534" height="39" uuid="0f9dd88e-5f1c-4c55-995e-ebfbe1ddbc19"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["2	เงินประกันการใช้ไฟฟ้า					" + $P{doc_Cost}	+ " บาท\n" + "	(จะใช้หนังสือค้ำประกันธนาคารหรือพันธบัตรรัฐบาลก็ได้)"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="313" y="102" width="242" height="49" uuid="eeda02ab-f9eb-4d04-9103-917e61437af6"/>
+				<textElement textAlignment="Center" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["รวมเป็นเงิน	" + ($P{doc_Cost} + $P{doc_Insurance})	+ " บาท"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="20" y="156" width="534" height="19" uuid="8bff7789-5a38-46b6-b8e3-b961403869dd"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA["	ยืนราคาถึงวันที่ " + $P{doc_SubmisDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="177" width="554" height="42" uuid="68368a37-d338-4553-be32-4c28594cfa52"/>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<text><![CDATA[ 	       จึงเรียนมาเพื่อโปรดชำระค่าใช้จ่ายดังกล่าวให้การไฟฟ้านครหลวงภายในกำหนดยืนราคา พร้อมทั้งนำหลักฐานและ/หรือปฏิบัติตามเงื่อนไขท้ายหนังสือนี้ (ถ้ามี) เพื่อดำเนินการให้ต่อไป]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="390" y="221" width="108" height="19" uuid="cdba9340-edb7-49fb-b5b4-04d322e3ed95"/>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunIT๙" size="14"/>
+				</textElement>
+				<text><![CDATA[ขอแสดงความนับถือ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="246" width="259" height="55" uuid="b41df779-48d9-4a61-8113-3575b3103878"/>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunIT๙" size="10"/>
+				</textElement>
+				<text><![CDATA[แผนกบริการ
+การไฟฟ้านครหลวง เขตบางใหญ่
+38/15 ม.10
+ต.บางเลน อ.บางใหญ่ นนทบุรี 11140
+โทร.	0-2832-5224   โทรสาร	0-2832-5292]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="255" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="3" width="110" height="16" uuid="63e84930-0979-4245-b49c-ab9d98bfbd3b"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[วันที่พิมพ์ :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="3" width="444" height="16" isPrintWhenDetailOverflows="true" uuid="84b64583-f3ad-4d2f-ae24-46494797f485">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[DATE( )]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="20" width="110" height="15" uuid="061c5165-e0bc-4be1-8915-6ce8438eb826"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[เลขรับเรื่องหลัก :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="20" width="444" height="15" isPrintWhenDetailOverflows="true" uuid="74a9cc28-d19d-47ca-a4c8-4a6de44d8d3d">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{doc_ReceiptNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="36" width="110" height="15" uuid="451d4809-329d-4503-98e5-6f160e055545"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ชื่อผู้ขอใช้ไฟฟ้า   :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="36" width="444" height="15" isPrintWhenDetailOverflows="true" uuid="2485c61b-d72c-4308-97b3-bbedde46a25f">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{useElectName}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="52" width="110" height="14" uuid="67a205b3-8338-4ec8-9517-6233448d3e2b"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[สถานที่ใช้ไฟฟ้า :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="52" width="444" height="14" isPrintWhenDetailOverflows="true" uuid="3f810f2c-7487-4111-9eb0-4ef34d1cf8b8">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{electAddress}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="67" width="110" height="13" uuid="6edffad6-9dc7-490c-9939-641bc825af79"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ขนาดเครื่องวัดฯรวม :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="67" width="444" height="13" isPrintWhenDetailOverflows="true" uuid="95edbd66-2e8e-476e-bf55-ae65c49ea9b8">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meterSizeAll}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="81" width="110" height="19" uuid="a0c00fc2-7e7e-41a5-b40f-eeb1473600cf"/>
+				<textElement textAlignment="Left" verticalAlignment="Top">
+					<font fontName="TH SarabunIT๙" size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ขนาดของ Load ส่วนกลาง :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" x="110" y="81" width="444" height="19" isPrintWhenDetailOverflows="true" uuid="be900514-5a84-4c89-bf77-9d8a756bbf4e">
+					<property name="com.jaspersoft.studio.unit.leftIndent" value="cm"/>
+					<property name="com.jaspersoft.studio.unit.rightIndent" value="cm"/>
+				</reportElement>
+				<box leftPadding="0" bottomPadding="1" rightPadding="0"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunIT๙" size="9"/>
+					<paragraph leftIndent="5" rightIndent="5" spacingBefore="2" spacingAfter="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{centerLoadSize}]]></textFieldExpression>
+			</textField>
+			<componentElement>
+				<reportElement x="1" y="120" width="553" height="133" uuid="0cae19f5-9ddf-4149-baaa-34ba51be771c">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="Dataset1" uuid="ed44fdc9-448b-4e43-aa91-d9875a340152">
+						<dataSourceExpression><![CDATA[$P{dataList}]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="40" uuid="459d91dc-7bfe-47b2-aace-6867dc8cc661">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="30" uuid="9d9ddbcd-f80b-4738-8184-7177a785a918"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[อาคาร]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="40" height="30" uuid="67de245a-88bb-4ff3-89c3-84929ed7f268"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{buildingNo}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="40" uuid="8998a737-a707-4f8f-bbb0-8b874f3282c3">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="30" uuid="6f75e95d-2394-4efa-b097-b9e83b42c80b"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[ชั้น]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="40" height="30" uuid="4288bf76-8987-4f70-b01f-1d0445f74be5"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{floorNo}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="40" uuid="43365e86-2fb0-48f4-8ead-4e6ea68bdf82">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="30" uuid="8deaa5aa-5af9-440e-b519-aa2c9059ece0"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[โซน]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="40" height="30" uuid="220c2a51-a028-423c-b6bc-c552fe3cc1f2"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{zoneNo}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="40" uuid="7fabd3b1-0a48-4e9c-9056-e0622cb92ab6">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="40" height="30" uuid="60145300-cf3b-46c9-bdea-b3fbde3eba2e"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[ห้อง]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="40" height="30" uuid="77b0ceb1-b4fc-4bf0-a987-08449abf85db"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{roomNo}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="50" uuid="01215fb4-86b4-4a06-b536-6386382db64d">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="50" height="30" uuid="93f42c02-c366-492c-8311-044e447d238e"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[ขนาดการใช้]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="50" height="30" uuid="fc965d3d-bf24-4c6f-ac76-ace1cebb1638"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{usageSize}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="150" uuid="713d4ba5-2b51-49d5-8722-ba2828baa952">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="150" height="30" uuid="01821f65-c556-4297-ad40-4d54124e765e"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[ค่าติดตั้งที่เรียกเก็บ/
+ชำระไว้แล้ว
+]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="150" height="30" uuid="00da94c9-cd76-4f6e-b542-3447b4f359ae"/>
+								<textElement textAlignment="Right" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{setupCost}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+					<jr:column width="193" uuid="e57b04fb-d52f-4185-b594-0f87f8810e77">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+						<jr:tableHeader style="Table_TH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement x="0" y="0" width="193" height="30" uuid="86443d91-c785-46d1-9b39-f77999a6ef1f"/>
+								<textElement textAlignment="Center">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<text><![CDATA[หลักประกัน
+การใช้ไฟฟ้า
+]]></text>
+							</staticText>
+						</jr:tableHeader>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<textField>
+								<reportElement x="0" y="0" width="193" height="30" uuid="8fa4a826-0544-4469-9693-5d1977f1daf6"/>
+								<textElement textAlignment="Right" verticalAlignment="Middle">
+									<font fontName="TH NiramitIT๙ " size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{insurance}]]></textFieldExpression>
+							</textField>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="1"/>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+			<staticText>
+				<reportElement x="0" y="101" width="110" height="16" uuid="188c7609-3d8f-40cd-b835-94cb0aebf5e6"/>
+				<textElement textAlignment="Center" verticalAlignment="Top">
+					<font fontName="THSarabunIT๙" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[รายละเอียดค่าใช้จ่าย]]></text>
+			</staticText>
+		</band>
+	</columnFooter>
+</jasperReport>

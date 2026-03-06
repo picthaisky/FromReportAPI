@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report03-01" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bf251ac3-589d-4138-9757-6d9b5a8b7bcc">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="Logo" class="java.lang.String"/>
+	<parameter name="formType" class="java.lang.String"/>
+	<parameter name="copyTxt" class="java.lang.String"/>
+	<parameter name="install02" class="java.lang.String"/>
+	<parameter name="contract" class="java.lang.String"/>
+	<parameter name="plant" class="java.lang.String"/>
+	<parameter name="gvDate" class="java.lang.String"/>
+	<parameter name="gvMonth" class="java.lang.String"/>
+	<parameter name="gvYear" class="java.lang.String"/>
+	<parameter name="meaAuth01" class="java.lang.String"/>
+	<parameter name="meaAddr" class="java.lang.String"/>
+	<parameter name="bpName" class="java.lang.String"/>
+	<parameter name="authPer01" class="java.lang.String"/>
+	<parameter name="bpAge" class="java.lang.String"/>
+	<parameter name="idNumber" class="java.lang.String"/>
+	<parameter name="stdAddr" class="java.lang.String"/>
+	<parameter name="meterSize" class="java.lang.String"/>
+	<parameter name="meterTypr" class="java.lang.String"/>
+	<parameter name="serAddr01" class="java.lang.String"/>
+	<parameter name="serAddr02" class="java.lang.String"/>
+	<parameter name="tel" class="java.lang.String"/>
+	<parameter name="fax" class="java.lang.String"/>
+	<parameter name="gvIsoCode" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="153" splitType="Stretch">
+			<image>
+				<reportElement x="218" y="32" width="125" height="119" uuid="91b062f0-710f-475e-8756-fd25f0e79b12"/>
+				<imageExpression><![CDATA[$P{Logo}]]></imageExpression>
+			</image>
+			<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+				<reportElement x="430" y="33" width="100" height="30" uuid="45e1a3ea-e2da-4808-b6a9-3c4dca8f3cbe"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{copyTxt}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="34" splitType="Stretch">
+			<staticText>
+				<reportElement x="140" y="1" width="280" height="30" uuid="f1a07935-5b80-4a74-9bca-90bac71e9b89"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="19" isBold="true"/>
+				</textElement>
+				<text><![CDATA[สัญญาซื้อขายไฟฟ้า]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="128" splitType="Stretch">
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="315" y="21" width="214" height="20" uuid="ec6db72f-f157-4cae-b6a5-ec083ad6ce15"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["เครื่องวัดหน่วยไฟฟ้า เลขที่ "+$P{install02}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="315" y="42" width="214" height="20" uuid="75263b45-bd57-4e67-91cd-e70b8f3b6311"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["บัญชีแสดงสัญญาเลขที่ "+$P{contract}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="315" y="64" width="214" height="20" uuid="cadd60e0-8f23-4cea-8b45-caac78107f5a"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ทําที่ "+$P{plant}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" pattern="วันที่ d เดือน MMMM  พ.ศ. yyyy" isBlankWhenNull="true">
+				<reportElement x="315" y="84" width="214" height="20" uuid="581dcc1d-0a9d-4ed8-92ef-1969fe959daf"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["วันที่ "+$P{gvDate}+" เดือน "+$P{gvMonth}+" พ.ศ. "+$P{gvYear}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="412" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<frame>
+				<reportElement x="29" y="2" width="524" height="400" uuid="bed19ff1-4db8-4ca1-beb2-bd6910d5e1e5"/>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="355" width="494" height="20" uuid="609f1600-c8f0-4570-ae7e-da0890cc5b04"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["ประโยชน์ตามกฎหมาย"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="38" y="333" width="458" height="20" uuid="c69f455c-c0e0-454e-9e72-b447816da53f"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["๑.๓ ผู้ขายมีหน้าที่เก็บข้อมูลของผู้ซื้อเป็นความลับและไม่นำไปใช้เพื่อประโยชน์อื่น เว้นแต่เป็นการใช้เพื่อ"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="311" width="494" height="20" uuid="ca47416e-5c47-4bc2-b82d-dac844d02efa"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["ผู้ซื้อได้ให้ความยินยอมโดยชัดแจ้ง"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="289" width="494" height="20" uuid="41f8be8a-5d32-4e9c-a948-9813c973e572"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["ซื้อให้ข้อมูลส่วนบุคคลเกินจำเป็นมิได้ เว้นแต่ผู้ขายได้แจ้งวัตถุประสงค์ของการขอข้อมูลดังกล่าวให้แก่ผู้ซื้อทราบ และ"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="38" y="267" width="458" height="20" uuid="f6e6ebe5-cb7a-45fa-864e-21be16a3378c"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["๑.๒ ผู้ซื้อต้องให้ข้อมูลที่ถูกต้อง ครบถ้วนตามความเป็นจริงแก่ผู้ขายเพื่อจัดทำสัญญานี้ และผู้ขายจะขอให้ผู้"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="245" width="494" height="20" uuid="f072bd8d-b75a-4527-a2c9-cc86c1ee8872"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["สัญญาฉบับนี้มีผลใช้บังคับตั้งแต่วันที่ทั้งสองฝ่าย ได้ลงนามในสัญญาเป็นต้นไป"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="223" width="522" height="20" uuid="3cb23a22-3118-4c86-8af1-d0e0f44f5fde"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$P{tel} +" "+ $P{fax}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="201" width="522" height="20" uuid="12020b92-dfe2-4b3a-b4af-f69f6bc1837e"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$P{serAddr01}+" "+$P{serAddr02}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="180" width="522" height="20" uuid="ebf1707c-695a-4b8b-aebf-6639eaee7a8d"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["หรือผ่านการบรรจบไฟฟ้า ขนาด  "+$P{meterSize}+"  เป็นผู้ใช้ไฟฟ้าประเภท  "+ $P{meterTypr}+"  ณ บ้านเลขที่"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="38" y="158" width="486" height="20" uuid="9e3843a7-5895-441b-88d5-28ea7e68f83b"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA["๑.๑ ผู้ซื้อตกลงซื้อและผู้ขายตกลงขายไฟฟ้า โดยจะจ่ายไฟฟ้าให้ผู้ซื้อผ่านมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="113" width="522" height="20" uuid="e021462d-8782-45cc-b6b6-c8ddbc66c753"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["ซึ่งต่อไปนี้ในสัญญาจะเรียกว่า “ผู้ซื้อ” อีกฝ่ายหนึ่งทั้งสองฝ่าย ตกลงทำสัญญากันไว้ มีข้อความดังต่อไปนี้"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="136" width="522" height="20" uuid="c44df82f-f884-4553-b350-880bdeceaf9c"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA["๑. ข้อตกลงซื้อขายไฟฟ้า"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="91" width="522" height="20" uuid="93508d52-880b-4c8a-92b2-c5355389f252"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$P{stdAddr}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="47" width="522" height="20" uuid="1753050d-59e4-4eec-80d9-a20981e0c1c2"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["ซึ่งต่อไปนี้ ในสัญญาจะเรียกว่า “ผู้ขาย” ฝ่ายหนึ่ง กับ "+ $P{bpName} +" "+ $P{authPer01}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+					<reportElement x="2" y="69" width="522" height="20" uuid="eb52e8f7-de30-4aee-8966-5203da6f2c5f"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["อายุ "+$P{bpAge}+ " ปี เลขประจำตัวประชาชน / ทะเบียนนิติบุคคล เลขที่ "+$P{idNumber}+ "  อยู่บ้านเลขที่"]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="2" y="25" width="522" height="20" uuid="1e5ad93e-5845-4a39-aa4f-e5c8f44cf164"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["สำนักงานตั้งอยู่ "+$P{meaAddr}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+					<reportElement x="38" y="3" width="486" height="20" uuid="d0638d9d-2048-47cc-b713-e0a4747cf18b"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+						<font fontName="TH SarabunPSK" size="16"/>
+					</textElement>
+					<textFieldExpression><![CDATA["สัญญานี้ทำขึ้นระหว่างการไฟฟ้านครหลวง " + " (โดย "+ $P{meaAuth01} + " ผู้รับมอบอำนาจ)"]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="73">
+			<staticText>
+				<reportElement positionType="FixRelativeToBottom" x="297" y="11" width="229" height="20" uuid="f01b443a-9d77-4b36-a5c4-93a592c0abe0">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="11" width="230" height="20" uuid="31406f75-d318-46dc-b082-01afa750bab2">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="31" y="38" width="100" height="20" uuid="0f5c24f3-93f1-41ee-97cf-b0248f682c77"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ID:ZISUCSF001]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="381" y="39" width="144" height="20" uuid="1f135ffa-cbe5-4120-9503-829d385ebb7b"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{gvIsoCode}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+</jasperReport>

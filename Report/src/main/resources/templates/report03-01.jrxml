@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report03-01" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bf251ac3-589d-4138-9757-6d9b5a8b7bcc">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<image>
+				<reportElement x="242" y="4" width="71" height="70" uuid="936e1810-ca78-4168-94a0-49c2f152d91c"/>
+				<imageExpression><![CDATA["https://upload.wikimedia.org/wikipedia/th/3/38/MEA_Logo.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="160" y="8" width="237" height="20" uuid="097f58e8-c2d7-4ecf-8727-fd6fa6757fb0"/>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="true" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[สัญญาซื้อขายไฟฟ้า]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="250" y="0" width="270" height="70" forecolor="#190DFC" uuid="1a3c7e88-6a10-4f51-aec3-523b3310e180"/>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="14" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[เครื่องวัดหน่วยไฟฟ้า เลขที่............................
+บัญชีแสดงสัญญาเลขที่............................
+ทําที่..................................................
+วันที่............เดือน............. พ.ศ...........]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="470" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.spreadsheet.SpreadsheetLayout"/>
+			<staticText>
+				<reportElement x="40" y="30" width="490" height="175" forecolor="#190DFC" uuid="35507e1f-59e9-4a33-a3b8-579ca7de0e25">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" rotation="None">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[	สัญญานี้ทําขึ้นระหว่างการไฟฟ้านครหลวง (โดย............................................................ผู้รับมอบอํานาจ)
+สํานักงานตั้งอยู่เลขที่...........................ซอย...........................................ถนน.................................. .............แขวง/ตําบล
+................................เขต/อําเภอ.............................................................จังหวัด.................................... ........ซึ่งต่อไปนี้
+ในสัญญาจะเรียกว่า “ผู้ขาย” ฝ่ายหนึ่ง กับ............................................................................................ ....................
+(โดย................................................................................ผู้รับมอบอํานาจ) อายุ............ปี เลขประจําตัวประชาชน/
+ทะเบียนนิติบุคคล เลขที่..................................... อยู่บ้านเลขที่................หมู่ที่.............ตรอก/ซอย
+.....................................ถนน..................................แขวง/ตําบล.............................เขต/อําเภอ........................................
+จังหวัด...........................................ซึ่งต่อไปนี้ในสัญญาจะเรียกว่า “ผู้ซื้อ” อีกฝ่ายหนึ่งทั้งสองฝ่ายตกลงทําสัญญากันไว้
+มีข้อความดังต่อไปนี้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="204" width="490" height="255" forecolor="#190DFC" uuid="a143dd3b-f5a9-4cc7-9490-bf0861e462fb">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" rotation="None">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[๑. ข้อตกลงซื้อขายไฟฟ้า
+	๑.๑ ผู้ซื้อตกลงซื้อและผู้ขายตกลงขายไฟฟ้า โดยจะจ่ายไฟฟ้าให้ผู้ซื้อผ่านมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า
+หรือผ่านการบรรจบไฟฟ้า ขนาด................................... เป็นผู้ใช้ไฟฟ้าประเภท.............. ณ บ้านเลขที่ .........................
+ซอย.................................. ถนน.............................................แขวง/ตําบล........................................เขต/อําเภอ
+.................................จังหวัด........................................รหัสไปรษณีย์ ..................... โทรศัพท์.. ................................
+โทรศัพท์เคลื่อนที่..................................โทรสาร..................................สัญญาฉบับนี้มีผลใช้บังคับตั้งแต่วันที่ทั้งสองฝ่าย
+ได้ลงนามในสัญญาเป็นต้นไป
+	๑.๒ ผู้ซื้อต้องให้ข้อมูลที่ถูกต้อง ครบถ้วนตามความเป็นจริงแก่ผู้ขายเพื่อจัดทําสัญญานี้ และผู้ขายจะขอให้ผู้
+ซื้อให้ข้อมูลส่วนบุคคลเกินจําเป็นมิได้ เว้นแต่ผู้ขายได้แจ้งวัตถุประสงค์ของการขอข้อมูลดังกล่าวให้แก่ผู้ซื้อทราบ และ
+ผู้ซื้อได้ให้ความยินยอมโดยชัดแจ้ง
+	๑.๓ ผู้ขายมีหน้าที่เก็บข้อมูลของผู้ซื้อเป็นความลับและไม่นําไปใช้เพื่อประโยชน์อื่น เว้นแต่เป็นการใช้เพื่อ
+ประโยชน์ตามกฎหมาย]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="59"/>
+	</pageFooter>
+	<summary>
+		<band height="74" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout"/>
+			<staticText>
+				<reportElement positionType="FixRelativeToBottom" x="304" y="13" width="241" height="20" uuid="f01b443a-9d77-4b36-a5c4-93a592c0abe0">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="13" width="241" height="20" uuid="31406f75-d318-46dc-b082-01afa750bab2">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="40" width="100" height="20" uuid="0f5c24f3-93f1-41ee-97cf-b0248f682c77"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID:ZISUCSF001]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="380" y="39" width="163" height="20" uuid="c7bcff07-40f2-4fa2-9e97-7aa5c965361b"/>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ฟข - บร - 002 : 22-06-2559]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>

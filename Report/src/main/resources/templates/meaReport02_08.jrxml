@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report02-08" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cfb9d779-21c6-45ea-986f-f3dbdb8a033c">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<pageHeader>
+		<band height="31">
+			<staticText>
+				<reportElement x="264" y="3" width="33" height="25" uuid="2af5ac96-7c9c-4b57-b1fa-adb28cd57d83"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๘]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="698" splitType="Stretch">
+			<staticText>
+				<reportElement x="39" y="105" width="500" height="130" forecolor="#000000" uuid="6977448d-e3b8-45ab-943d-158bb107fd91"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	๑๓.๑ การบอกเลิกสัญญา ให้คู่สัญญาฝ่ายที่ขอบอกเลิกสัญญา ทําเป็นหนังสือแจ้งบอกเลิกสัญญาไปยัง
+คู่สัญญาอีกฝ่ายหนึ่งทราบล่วงหน้าไม่น้อยกว่า ๑๕ (สิบห้า) วัน ก่อนวันที่ประสงค์จะเลิกสัญญา
+	๑๓.๒ ผู้ซื้อถูกงดจ่ายไฟฟ้าเนื่องจากไม่ปฏิบัติตามสัญญานี้และไม่กลับมาขอใช้ไฟฟ้าใหม่ภายหลังการแก้ไข
+เหตุที่ถูกงดจ่ายไฟฟ้ารวมทั้งไม่ชําระค่าบริการที่เกี่ยวข้อง ภายในเวลา ๑ (หนึ่ง) ปี นับจากวันที่ถูกงดจ่ายไฟฟ้า
+	หนังสือสัญญาฉบับนี้ได้จัดทําขึ้นเป็นสองฉบับ มีข้อความตรงกันทุกประการ คู่สัญญาได้อ่านสัญญานี้โดย
+ตลอดเป็นที่เข้าใจดีแล้ว จึงได้ลงลายมือชื่อ และประทับตรา (ถ้ามี) ไว้เป็นสําคัญต่อหน้าพยาน แล้วมอบต้นฉบับให้แก่
+ผู้ขาย และคู่ฉบับให้ผู้ซื้อเก็บไว้เป็นหลักฐานต่อกัน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="246" width="90" height="30" forecolor="#000000" uuid="1b125b54-0cf0-41ac-b92a-e89d7ab61c01"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[การไฟฟ้านครหลวง
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="294" width="210" height="28" forecolor="#000000" uuid="27bf86ee-fcc0-4860-90da-241fcfdb80de"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) ............................................... ผู้ขาย]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="408" width="310" height="28" forecolor="#000000" uuid="d84817b8-b93c-42fd-a274-21f2a2477d2e"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) ............................................................ ผู้ซื้อ/ผู้รับมอบอํานาจ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="518" width="240" height="28" forecolor="#000000" uuid="e3febcb0-cdf4-487b-98fd-1b645a35ff4d"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) ........................................................... พยาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="596" width="240" height="28" forecolor="#000000" uuid="58d76eb8-0b26-43b4-834a-d00c1bc7b499"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) ........................................................... พยาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="262" y="437" width="180" height="28" forecolor="#000000" uuid="e61c15e1-7e08-4c29-aaec-fa4eb1c49c4c"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[( .............................................................. )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="262" y="624" width="180" height="28" forecolor="#000000" uuid="f5785fdb-9061-4d37-b6d9-272d1d406a1f"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[( .............................................................. )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="262" y="545" width="180" height="28" forecolor="#000000" uuid="ca97967e-4f77-48f8-a050-48889a24821c"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[( .............................................................. )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="262" y="466" width="260" height="28" forecolor="#000000" uuid="b3e9aeba-0732-43b0-ad10-5b09281dcd7f"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ตามหนังสือมอบอํานาจ ลว. ................................ )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="322" width="309" height="28" forecolor="#000000" uuid="9e09d430-f631-4679-800d-aa51bd2eeb60"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(การไฟฟ้านครหลวง โดย .............................................. ผู้รับมอบอํานาจ)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="350" width="310" height="28" forecolor="#000000" uuid="45da308f-c81f-4890-93bb-56439020dd7c"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(ตามคําสั่งการไฟฟ้านครหลวงที่ ................... ลว. ....................................)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="81" width="500" height="24" uuid="5df0a3f8-f673-4f62-841a-31e1b682860c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑๓. การสิ้นสุดของสัญญา]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="16" width="500" height="64" uuid="f999cca8-5463-44ec-98ee-2a91b7166f33"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	ทั้งนี้ ผู้ขายจะประกาศให้ผู้ซื้อทราบถึงการแก้ไขเพิ่มเติมดังกล่าวผ่านทางสื่อที่ผู้ซื้อเข้าถึงโดยเร็ว รวมทั้งแสดง
+ณ ที่ทําการของผู้ขายเพื่อให้ตรวจสอบได้และให้ถือว่าการแก้ไขเพิ่มเติมเปลี่ยนแปลงดังกล่าวเป็นส่วนหนึ่งของหนังสือ
+สัญญานี้]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="62" splitType="Stretch">
+			<staticText>
+				<reportElement x="31" y="14" width="218" height="20" uuid="ded64fdb-69d5-4ff3-bad7-44186f50edf2"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="307" y="14" width="219" height="20" uuid="394cdb60-6a00-48fc-8518-745b0902cdd2"/>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+		</band>
+	</columnFooter>
+</jasperReport>

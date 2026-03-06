@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report03-05" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="5176b0e4-0d6b-4bbb-ad4e-eec874f984f6">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<pageHeader>
+		<band height="31">
+			<staticText>
+				<reportElement x="264" y="3" width="33" height="25" uuid="2ea690dd-9b31-4d1d-9b59-1a841079a1b5"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๕]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="700" splitType="Stretch">
+			<staticText>
+				<reportElement x="32" y="2" width="502" height="226" uuid="623bcbf9-d8a5-42a2-b3b1-d995d375885d"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[มิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า หากมีหลักฐานเชื่อได้ว่าผู้ซื้อมีเจตนากระทําหรือใช้ให้ผู้อื่นกระทํา ผู้ซื้อยอมให้ผู้ขายงดจ่าย ไฟฟ้า และยอมชําระค่าเสียหาย ค่าไฟฟ้าเพิ่มย้อนหลัง ตลอดจนยินยอมชําระเบี้ยปรับตามอัตราที่ผู้ขายกําหนด
+	๖.๖ ผู้ซื้อต้องจัดหาอุปกรณ์ตัดวงจรไฟฟ้าและเครื่องป้องกันกระแสไฟฟ้าเกินติดตั้งไว้ระหว่างมิเตอร์หรือเครื่องวัด หน่วยไฟฟ้าของผู้ขายกับวงจรไฟฟ้าภายในของผู้ซื้อ โดยอุปกรณ์ตัดวงจรไฟฟ้า และเครื่องป้องกันกระแสไฟฟ้าเกินต้องมี ขนาดที่สามารถตัดกระแสไฟฟ้าสอดคล้องกับขนาดของมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้าและต้องมีความทนทานในการตัด กระแสไฟฟ้าลัดวงจร (Interrupting Capacity) เมื่อเกิดไฟฟ้าลัดวงจรในอุปกรณ์ไฟฟ้าภายใน หากผู้ซื้อมิได้ดําเนินการจน เกิดความเสียหายต่อระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้าของผู้ขาย ผู้ซื้อ ยินยอมชําระค่าเสียหายให้แก่ ผู้ขายเนื่องจาก เหตุดังกล่าว
+	๖.๗ ผู้ซื้อต้องไม่สร้างสิ่งปิดกั้นอุปกรณ์ระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้าหรือกระทําการอย่างใดๆ จนเป็น เหตุให้อาจเกิดอันตราย ไม่สะดวกในการตรวจสอบ และบํารุงรักษาอุปกรณ์ระบบจําหน่ายไฟฟ้า หรือระบบจ่ายไฟฟ้า หรือการจด หน่วยไฟฟ้า หากฝ่าฝืนผู้ขายมีสิทธิรื้อถอนและเรียกเก็บค่าใช้จ่ายรวมทั้งยินยอมให้ผู้ขายงดจ่ายไฟฟ้าได้ด้วย และไม่รับผิดชอบ กรณีมีค่าเสียหายเกิดขึ้น เว้นแต่มีข้อตกลงเป็นอย่างอื่น]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="32" y="228" width="502" height="21" uuid="09a805de-8590-474f-a707-fb79d13cc3bc"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๗. การกระทําโดยมิชอบเกี่ยวกับการใช้ไฟฟ้าหรือการละเมิดการใช้ไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="32" y="249" width="502" height="186" uuid="8cac078f-970b-4974-bfc6-854b35de98f4"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	“การกระทําโดยมิชอบเกี่ยวกับการใช้ไฟฟ้าหรือการละเมิดการใช้ไฟฟ้า” หมายความว่า การกระทําใดๆ โดยมิชอบ ด้วยกฎหมายต่ออุปกรณ์ระบบจําหน่ายไฟฟ้าหรือระบบจ่ายไฟฟ้า มิเตอร์ หรือเครื่องวัดหน่วยไฟฟ้าอุปกรณ์ประกอบมิเตอร์ หรือเครื่องวัดหน่วยไฟฟ้า เครื่องหมายหรือตราของผู้ขาย หรือการต่อไฟฟ้าตรงโดยไม่ผ่านมิเตอร์หรือเครื่องวัดหน่วย ไฟฟ้า หรือการละเมิดการใช้ไฟฟ้ากรณีอื่นๆเป็นผลให้ผู้ขายได้รับความเสียหาย
+	๗.๑ ผู้ซื้อจะไม่กระทําการใด ๆ หรือยอมให้ผู้อื่นกระทําการใด หรือได้รับประโยชน์จากการกระทําดังกล่าวอันเป็น การละเมิดการใช้ไฟฟ้าหรือการกระทําโดยมิชอบเกี่ยวกับการใช้ไฟฟ้า หากฝ่าฝืน ผู้ซื้อยินยอมชําระค่าเบี้ยปรับและค่าไฟฟ้า ที่เสียหายตามการปรับปรุงย้อนหลังตลอดจนค่าเสียหายอื่นใดอันเนื่องมาจากการกระทําโดยมิชอบเกี่ยวกับการใช้ไฟฟ้า หรือการละเมิดการใช้ไฟฟ้า ตามประกาศของผู้ขาย รวมทั้งยินยอมให้ผู้ขายงดจ่ายไฟฟ้า
+	๗.๒ ค่าไฟฟ้าที่เสียหายตามการปรับปรุงย้อนหลังตลอดจนค่าเสียหายอื่นใด หากผู้ซื้อขอผ่อนชําระ ผู้ขายจะคิด ดอกเบี้ยผ่อนชําระตามหลักเกณฑ์ของผู้ขาย]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="32" y="436" width="502" height="21" uuid="68ba4914-cfd9-44b5-9a2b-6773d1d62316"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๘. การคิดค่าไฟฟ้าต่ําหรือเกินกว่าความเป็นจริง]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="32" y="458" width="502" height="222" uuid="682b37a7-a1ca-4745-8dae-4d8095602d0c"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	๘.๑ การคิดค่าไฟฟ้าต่ํากว่าความเป็นจริง
+กรณีผู้ขายมีการคิดค่าไฟฟ้าต่ํากว่าความเป็นจริง เนื่องจากความคลาดเคลื่อนของมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า และหรือ อุปกรณ์ประกอบมิเตอร์หรือเครื่องวัดหน่วยไฟฟ้า หรือเกิดจากสาเหตุอื่นๆ ซึ่งมิใช่ความผิดของผู้ซื้อเป็นผลให้ต้องปรับปรุง ยอดการเรียกเก็บค่าไฟฟ้าเพิ่มขึ้น ผู้ขายมีสิทธิที่จะเรียกเก็บค่าส่วนต่างได้ โดยผู้ขายจะแจ้งให้ผู้ซื้อทราบโดยเร็ว ทั้งนี้ ผู้ขายจะเรียกเก็บค่าส่วนต่างการคิดค่าไฟฟ้าที่ต่ํากว่าความเป็นจริงย้อนหลังตั้งแต่ระยะเวลาเกิดค่าความคลาดเคลื่อนได้ ไม่เกิน ๓ (สาม) ปี ผู้ซื้อมีสิทธิขอผ่อนชําระค่าไฟฟ้าได้ตามหลักเกณฑ์ที่ผู้ขายกําหนดโดยความเห็นชอบของคณะกรรมการ กํากับกิจการพลังงานและผู้ขายจะไม่คิดดอกเบี้ย ในการผ่อนชําระข้อกําหนดตามวรรคแรก ให้บังคับใช้กับผู้ใช้ไฟฟ้า ประเภทที่ ๑ บ้านอยู่อาศัย และประเภทที่ ๒ กิจการขนาดเล็ก
+	๘.๒ การคิดค่าไฟฟ้าเกินกว่าความเป็นจริง
+กรณีมีการคิดค่าไฟฟ้าเกินกว่าความเป็นจริง ผู้ขายจะแจ้งให้ผู้ซื้อทราบภายใน ๑๕ (สิบห้า) วัน นับแต่วันที่ตรวจพบ ความผิดพลาดหากผู้ซื้อได้ชําระส่วนเกินไปแล้ว ผู้ขายจะคืนเงินส่วนต่างให้ผู้ซื้อเป็นตัวเงิน ภายใน ๓๐ (สามสิบ) วัน นับแต่วันที่แจ้งให้ผู้ซื้อทราบ]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="62">
+			<staticText>
+				<reportElement x="34" y="20" width="230" height="20" uuid="ba74bf53-bc2d-491d-b645-113aa0337fd7">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement positionType="FixRelativeToBottom" x="300" y="20" width="225" height="20" uuid="656bf9f3-72af-436b-bcb1-fd7585c06abd">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

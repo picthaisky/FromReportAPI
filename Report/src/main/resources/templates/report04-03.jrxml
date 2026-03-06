@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report04-03" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4138ac6b-0989-4eb6-9d7e-c7d882850ef8">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="BP_NAME_EV" class="java.lang.String"/>
+	<field name="AUTH_PER02_EV" class="java.lang.String"/>
+	<field name="MEA_AUTH01_EV" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="517" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout"/>
+			<staticText>
+				<reportElement x="280" y="0" width="280" height="25" uuid="d9ac0f4a-6f03-4d23-94b7-763919215f4c">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="true" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[การไฟฟ้านครหลวง]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="0" y="0" width="280" height="25" forecolor="#FF6600" uuid="318e7771-c121-4771-b8fb-0eb7d9bd51d0"/>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{BP_NAME_EV}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="40" y="60" width="240" height="25" uuid="c166f289-7d6e-4baa-a45b-2a9b0167bbb1">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ลงชื่อ .............................................................. ผู้ซื้อ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="60" width="240" height="25" uuid="76f5825c-7a22-4d12-ac77-0d67102e089c">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ลงชื่อ ............................................................. ผู้ขาย]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="79" y="85" width="140" height="25" forecolor="#FF6600" uuid="e88daa39-5395-4eca-a7fe-4fcad190bc96">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{AUTH_PER02_EV}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="40" y="110" width="240" height="25" uuid="84355ac6-0dcb-46c9-9c20-02f0e46f4e85">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ตำแหน่ง ..........................................................]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="111" width="240" height="25" uuid="1ade3bbe-9a1d-4902-8cd5-f4f5d71da7da">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ตำแหน่ง ..........................................................]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="59" y="85" width="20" height="25" uuid="064a66c7-3318-42ca-aa87-08005a40c946">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[(]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="220" y="85" width="20" height="25" uuid="458f3f2d-1dbc-4aca-8905-ec61d8f67049">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="336" y="85" width="20" height="25" uuid="34c798f1-d562-44cc-ac85-0d771f1f9ef7">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[(]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="356" y="85" width="140" height="25" forecolor="#FF6600" uuid="77ad1a15-6bb1-4e55-94e0-c50011d63125">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{MEA_AUTH01_EV}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="497" y="85" width="20" height="25" uuid="948e6b25-1c3e-42dd-9e79-a1fcfb6943ea">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="135" width="240" height="25" uuid="c0609d74-be2e-4284-84f8-56facf51523a">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ผู้รับมอบอำนาจ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="136" width="240" height="25" uuid="d5ab795c-31ca-4ab6-8f90-953e3d906955">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ผู้รับมอบอำนาจ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="244" width="240" height="25" uuid="8c98fb23-2ac9-488e-9403-22d65f121803">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ตำแหน่ง ..........................................................]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="193" width="240" height="25" uuid="773c8e7d-265f-456f-883d-2972b40feb38">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ลงชื่อ ............................................................ พยาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="59" y="218" width="181" height="25" uuid="3ceb4103-9677-4bf5-8fc3-75828db32fc6">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[( ......................................... )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="243" width="240" height="25" uuid="b59a5989-1905-4f94-9127-cf43fce379d0">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ตำแหน่ง ..........................................................]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="193" width="240" height="25" uuid="de066249-e361-481a-bcc4-f707d2d672e5">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[ลงชื่อ ............................................................ พยาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="336" y="218" width="181" height="25" uuid="513334e5-247c-4aba-8a19-f003d613f340">
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[( ......................................... )]]></text>
+			</staticText>
+		</band>
+	</detail>
+</jasperReport>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report02-07" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="fcad91bc-67ca-46e8-aa4a-8fcf6d77a5b1">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="securityType" class="java.lang.String"/>
+	<parameter name="securityAmount" class="java.lang.String"/>
+	<parameter name="securitySpellingAmount" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<pageHeader>
+		<band height="31">
+			<staticText>
+				<reportElement x="264" y="3" width="33" height="25" uuid="44de80d4-97d1-429e-8e4e-185dc79c9bcf"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[๗]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="710" splitType="Stretch">
+			<staticText>
+				<reportElement x="38" y="72" width="496" height="297" forecolor="#000000" uuid="cc215006-ee5b-4c02-b77b-6174b7610a63"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[เพื่อเป็นหลักประกันการใช้ไฟฟ้า เช่น ค่าไฟฟ้า ค่าเบี้ยปรับ ดอกเบี้ย หนี้อื่นที่เกี่ยวข้องกับการใช้ไฟฟ้า และหรือหนี้สินที่ เกิดจากการไม่ปฏิบัติตามสัญญาซื้อขายไฟฟ้า
+	๙.๒ หลักประกันที่ผู้ซื้อนํามามอบให้เป็นการเรียกเก็บในครั้งแรกที่เริ่มการใช้ไฟฟ้าตามอัตราที่ผู้ขายกําหนด หากปรากฏว่าหลักประกันดังกล่าวลดลงด้วยเหตุใดๆ หรือมีจํานวนหลักประกันไม่เป็นไปตามอัตราที่กําหนดก็ตาม ผู้ซื้อต้องหาหลักประกันใหม่หรือหลักประกันเพิ่มเติมให้มีจํานวนครบถ้วนมามอบให้แก่ผู้ขายภายใน ๑๕ (สิบห้า) วันนับแต่วันที่ได้รับแจ้งเป็นหนังสือจากผู้ขายหากไม่ปฏิบัติตาม ผู้ซื้อยินยอมให้ผู้ขายงดจ่ายไฟฟ้าได้
+	๙.๓ กรณีที่ผู้ซื้อวางหลักประกันการใช้ไฟฟ้าด้วยเงินสด ผู้ขายจะคืนดอกผลที่เกิดขึ้นจากการวางเงินประกัน การใช้ไฟฟ้าให้ผู้ซื้อตามเงื่อนไขที่ผู้ขายกําหนดโดยความเห็นชอบของคณะกรรมการ กํากับกิจการพลังงาน 		เมื่อสัญญาสิ้นสุดลงและผู้ซื้อไม่มีหนี้สินค้างชําระ ผู้ขายจะจ่ายคืนหลักประกันการใช้ไฟฟ้ารวมทั้งดอกผล ที่เกิดขึ้นจากการวางเงินประกัน การใช้ไฟฟ้า (ถ้ามี) ให้แก่ผู้ซื้อภายใน ๓๐ (สามสิบ) วันนับแต่วันสัญญาสิ้นสุด ผู้ขายจะพิจารณาลดหย่อนวงเงินหลักประกันการใช้ไฟฟ้าสําหรับผู้ซื้อที่มีประวัติการชําระค่าไฟฟ้าดีตามหลักเกณฑ์ ที่ผู้ขายกําหนด
+	๙.๔ ผู้ขายมีสิทธินําหลักประกันการใช้ไฟฟ้ารวมทั้งดอกผลที่เกิดขึ้นมาชําระหนี้ ในกรณีดังต่อไปนี้
+		๙.๔.๑ ผู้ซื้อไม่ชําระค่าไฟฟ้า หรือหนี้อื่นที่เกี่ยวข้องกับการใช้ไฟฟ้า และหรือหนี้สินที่เกิดจากการไม่
+ปฏิบัติตามสัญญาซื้อขายไฟฟ้าและถูกงดจ่ายไฟฟ้า
+		๙.๔.๒ เป็นค่าไฟฟ้างวดสุดท้ายเมื่อสัญญาสิ้นสุดลง]]></text>
+			</staticText>
+			<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+				<reportElement x="38" y="52" width="496" height="20" uuid="63f67a62-4614-4f9d-bb47-fa34aefe4fe5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["จำนวน "+ $P{securityAmount} +" บาท "+"( "+$P{securitySpellingAmount}+" )"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="38" y="628" width="496" height="64" uuid="38a00d0e-8cb2-4487-8055-8ff267e219bd"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	กรณีผู้ขายจําเป็นต้องแก้ไขเพิ่มเติมข้อกําหนดในสัญญานี้ให้แตกต่างไปจากเดิมหากการดําเนินการนั้นเป็นไป
+เพื่อประโยชน์ของคู่สัญญาและไม่ทําให้เสียประโยชน์แก่ผู้ซื้อ ให้สามารถดําเนินการได้โดยได้รับความเห็นชอบจาก
+คณะกรรมการกํากับกิจการพลังงาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="604" width="496" height="24" uuid="e312ac2d-5b36-4acb-93c3-3c0507c7f7cb"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑๒. การเปลี่ยนแปลงข้อสัญญา]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="485" width="496" height="23" uuid="168131f1-d3d1-425d-ba7e-7a2ff5ba88da"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑๑. การร้องเรียน และการแก้ไขปัญหาข้อร้องเรียน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="508" width="496" height="96" uuid="b25ef389-8ae1-4fee-b67c-43f1217c20e3"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	ผู้ขายจะจัดทําหลักเกณฑ์และวิธีพิจารณาเรื่องร้องเรียนที่เกิดจากการปฏิบัติตามสัญญานี้ ซึ่งมีข้อกําหนด
+เกี่ยวกับขั้นตอนระยะเวลาดําเนินการ รวมถึงการบรรเทาความเดือดร้อนเสียหายหรือผลกระทบเฉพาะหน้าให้กับผู้ซื้อ
+โดยหลักเกณฑ์ดังกล่าวจะสอดคล้องกับขั้นตอนและระยะเวลาตามที่กฎหมายว่าด้วยการประกอบกิจการพลังงานกําหนด
+	ทั้งนี้ผู้ขายจะประกาศหลักเกณฑ์ให้ผู้ซื้อทราบ ผ่านสื่อที่ผู้ซื้อเข้าถึงโดยเร็ว รวมทั้งแสดง ณ ที่ทําการของผู้ขาย
+เพื่อให้ผู้ซื้อสามารถตรวจสอบได้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="369" width="496" height="22" uuid="20695644-d0b3-4ab0-b03f-1633611e4144"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑๐. ข้อยกเว้นการงดจ่ายไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="391" width="496" height="94" uuid="f74d3e72-eee7-4df7-acdd-e908156482c5"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	ผู้ขายไม่สามารถงดจ่ายไฟฟ้าได้ในกรณี ดังต่อไปนี้
+	๑๐.๑ วันเสาร์และวันอาทิตย์
+	๑๐.๒ ผู้ซื้อหรือผู้ซื้อที่มีบุคคลอยู่ในความดูแลหรือมีผู้ป่วยที่มีความจําเป็นต้องใช้ไฟฟ้าในการเดินเครื่องมือ
+ทางการแพทย์เพื่อการรักษาพยาบาล หากไม่เช่นนั้นจะเป็นอันตรายต่อชีวิต ร่างกาย หรือสุขภาพ และลงทะเบียน
+รายชื่อกับผู้ขายตามหลักเกณฑ์ที่กําหนดโดยความเห็นชอบของคณะกรรมการกํากับกิจการพลังงาน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="8" width="496" height="24" uuid="3118e4e7-d17d-4f73-9d77-37663c27c793"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๙. หลักประกันการใช้ไฟฟ้า]]></text>
+			</staticText>
+			<textField textAdjust="ScaleFont" isBlankWhenNull="true">
+				<reportElement x="79" y="32" width="455" height="20" uuid="79143c0d-1a2f-4ebf-adfd-29bc9d724bff"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["๙.๑ ผู้ซื้อได้นํา "+ $P{securityType} +" มาวางค้ำประกันการใช้ไฟฟ้าตามสัญญานี้"]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="60" splitType="Stretch">
+			<staticText>
+				<reportElement x="31" y="13" width="241" height="20" uuid="8be159a9-b96c-414c-a684-6551af142cff"/>
+				<textElement>
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ขาย  ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="293" y="13" width="241" height="20" uuid="8eb361f2-63cb-4e2f-acce-a25c6198586a"/>
+				<textElement textAlignment="Right">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(ลายมือชื่อ) .................................................... ผู้ซื้อ  ]]></text>
+			</staticText>
+		</band>
+	</columnFooter>
+</jasperReport>

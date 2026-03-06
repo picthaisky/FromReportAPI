@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report03-07" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="df86c5d8-b744-4881-afe1-4a1e5386d732">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="530" splitType="Stretch">
+			<staticText>
+				<reportElement x="33" y="3" width="490" height="217" forecolor="#190DFC" uuid="b4817447-9d5d-4b49-bb41-b5558c05fb3f">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[	ทั้งนี้ ผู้ขายจะประกาศให้ผู้ซื้อทราบถึงการแก้ไขเพิ่มเติมดังกล่าวผ่านทางสื่อที่ผู้ซื้อเข้าถึงโดยเร็ว รวมทั้งแสดง
+ณ ที่ทําการของผู้ขายเพื่อให้ตรวจสอบได้และให้ถือว่าการแก้ไขเพิ่มเติมเปลี่ยนแปลงดังกล่าวเป็นส่วนหนึ่งของหนังสือ
+สัญญานี้
+๑๓. การสิ้นสุดของสัญญา
+	๑๓.๑ การบอกเลิกสัญญา ให้คู่สัญญาฝ่ายที่ขอบอกเลิกสัญญา ทําเป็นหนังสือแจ้งบอกเลิกสัญญาไปยัง
+คู่สัญญาอีกฝ่ายหนึ่งทราบล่วงหน้าไม่น้อยกว่า ๑๕ (สิบห้า) วัน ก่อนวันที่ประสงค์จะเลิกสัญญา
+	๑๓.๒ ผู้ซื้อถูกงดจ่ายไฟฟ้าเนื่องจากไม่ปฏิบัติตามสัญญานี้และไม่กลับมาขอใช้ไฟฟ้าใหม่ภายหลังการแก้ไข
+เหตุที่ถูกงดจ่ายไฟฟ้ารวมทั้งไม่ชําระค่าบริการที่เกี่ยวข้อง ภายในเวลา ๑ (หนึ่ง) ปี นับจากวันที่ถูกงดจ่ายไฟฟ้า
+หนังสือสัญญาฉบับนี้ได้จัดทําขึ้นเป็นสองฉบับ มีข้อความตรงกันทุกประการ คู่สัญญาได้อ่านสัญญานี้โดย
+ตลอดเป็นที่เข้าใจดีแล้ว จึงได้ลงลายมือชื่อ และประทับตรา (ถ้ามี) ไว้เป็นสําคัญต่อหน้าพยาน แล้วมอบต้นฉบับให้แก่
+ผู้ขาย และคู่ฉบับให้ผู้ซื้อเก็บไว้เป็นหลักฐานต่อกัน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="209" y="230" width="314" height="300" forecolor="#190DFC" uuid="d38b9573-23bb-4b0f-8088-b39d034bcfb5">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None">
+					<font fontName="TH SarabunPSK" size="16" isBold="false" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+				</textElement>
+				<text><![CDATA[การไฟฟ้านครหลวง
+(ลายมือชื่อ) ............................................... ผู้ขาย
+(การไฟฟ้านครหลวง โดย .............................................. ผู้รับมอบอํานาจ)
+(ตามคําสั่งการไฟฟ้านครหลวงที่ ................... ลว. ....................................)
+
+(ลายมือชื่อ) ............................................................ ผู้ซื้อ/ผู้รับมอบอํานาจ
+	( .............................................................. )
+	(ตามหนังสือมอบอํานาจ ลว. ................................ )
+
+(ลายมือชื่อ) ........................................................... พยาน
+	( .............................................................. )
+
+(ลายมือชื่อ) ........................................................... พยาน
+	( ..............................................................)]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="meaReport12" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="fe8cf23e-4bb5-4b75-a2a9-ac07a0101f59">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<subDataset name="Dataset1" uuid="edaca5bf-4a38-4711-8977-e7ac2f66c086">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+		<queryString>
+			<![CDATA[]]>
+		</queryString>
+		<field name="building" class="java.lang.String"/>
+		<field name="floor" class="java.lang.String"/>
+		<field name="zone" class="java.lang.String"/>
+		<field name="room" class="java.lang.String"/>
+		<field name="meterSize" class="java.lang.String"/>
+		<field name="alreadyPaid" class="java.lang.String"/>
+		<field name="secFees" class="java.lang.String"/>
+	</subDataset>
+	<parameter name="reportData12_01" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="meaAddress" class="java.lang.String"/>
+	<parameter name="docNo" class="java.lang.String"/>
+	<parameter name="billDate" class="java.lang.String"/>
+	<parameter name="subjectName" class="java.lang.String"/>
+	<parameter name="subjectTo" class="java.lang.String"/>
+	<parameter name="ref1" class="java.lang.String"/>
+	<parameter name="receiveNo" class="java.lang.String"/>
+	<parameter name="attach" class="java.lang.String"/>
+	<parameter name="refMessage1" class="java.lang.String"/>
+	<parameter name="refMessage2" class="java.lang.String"/>
+	<parameter name="detailList1" class="java.lang.String"/>
+	<parameter name="detailList2" class="java.lang.String"/>
+	<parameter name="amount1" class="java.lang.Double"/>
+	<parameter name="amount2" class="java.lang.Double"/>
+	<parameter name="totalAmount" class="java.lang.Double"/>
+	<parameter name="totalBathText" class="java.lang.String"/>
+	<parameter name="priceUpToDate" class="java.lang.String"/>
+	<parameter name="refMessage3" class="java.lang.String"/>
+	<parameter name="meaDistrict" class="java.lang.String"/>
+	<parameter name="meaDistAddress" class="java.lang.String"/>
+	<parameter name="meaDistTel" class="java.lang.String"/>
+	<parameter name="meaDistFax" class="java.lang.String"/>
+	<parameter name="zisId" class="java.lang.String"/>
+	<parameter name="Logo" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="docNo" class="java.lang.String"/>
+	<field name="meaAddress" class="java.lang.String"/>
+	<field name="date" class="java.lang.String"/>
+	<field name="subjectName" class="java.lang.String"/>
+	<field name="subjectTo" class="java.lang.String"/>
+	<field name="ref1" class="java.lang.String"/>
+	<field name="receiveNo" class="java.lang.String"/>
+	<field name="attach" class="java.lang.String"/>
+	<field name="refMessage1" class="java.lang.String"/>
+	<field name="refMessage2" class="java.lang.String"/>
+	<field name="detailList1" class="java.lang.String"/>
+	<field name="detailList2" class="java.lang.String"/>
+	<field name="amount1" class="java.lang.Double"/>
+	<field name="amount2" class="java.lang.Double"/>
+	<field name="totalAmount" class="java.lang.Double"/>
+	<field name="totalBathText" class="java.lang.String"/>
+	<field name="priceUpToDate" class="java.lang.String"/>
+	<field name="refMessage3" class="java.lang.String"/>
+	<field name="meaDistrictName" class="java.lang.String"/>
+	<field name="meaDistAddress" class="java.lang.String"/>
+	<field name="meaDistTel" class="java.lang.String"/>
+	<field name="meaDistFax" class="java.lang.String"/>
+	<field name="zisId" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="104" splitType="Stretch">
+			<image>
+				<reportElement x="225" y="13" width="111" height="81" uuid="247e2810-42dc-4740-b158-b9fe937955cf"/>
+				<imageExpression><![CDATA[$P{Logo}]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="213" splitType="Stretch">
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="370" y="2" width="174" height="78" uuid="5e2634dc-5e11-4643-9f0b-c79fd78557f7"/>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaAddress}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="211" y="74" width="140" height="22" uuid="1b7ff10e-f19a-48d1-9d95-95b8baa500a1"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{billDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="40" y="3" width="10" height="22" uuid="29bdd855-9d2d-4b3a-bd72-bd0ac37f7445"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ที่]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="99" width="27" height="22" uuid="3542427b-67cf-4dac-8ff5-09732d62dfd6"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[เรื่อง]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="121" width="27" height="22" uuid="1a482160-b8a9-4c8a-a02a-ceab4b6be689">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[เรียน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="143" width="40" height="22" uuid="e39c79c9-a018-4f25-8fed-00ef746e254e">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[อ้างถึง]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="165" width="60" height="22" uuid="251caa6b-c779-4b82-b5e5-f5d3dce6e770">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[เลขรับเรื่องที่]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="187" width="70" height="22" uuid="4ef208a4-95a4-4cd0-9d35-5e3ff888bc40">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[สิ่งที่แนบมาด้วย]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="3" width="160" height="22" uuid="93cb35a7-11c3-41a3-a2b0-8895de308dee">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{docNo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="67" y="99" width="160" height="22" uuid="7fc60f31-1c2a-4c43-af6e-8a85d114f503">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{subjectName}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="67" y="121" width="160" height="22" uuid="aca69ad7-8540-4353-8f07-0523428150b1">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{subjectTo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="80" y="143" width="160" height="22" uuid="73f66271-f5fa-44e0-bf74-ddfa3780727a">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ref1}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="100" y="165" width="160" height="22" uuid="05eaed0c-2ec3-4f1a-b668-55055da82a2d">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{receiveNo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="110" y="187" width="160" height="22" uuid="08301851-0ecf-409d-bd3a-aa3145a2fb85">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{attach}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="303" splitType="Stretch">
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="10" width="462" height="60" uuid="2e9c955b-3c9b-4b62-8ba3-2a719a3b51d0"/>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{refMessage1}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="70" width="400" height="22" uuid="44fe2b38-01bd-43f0-b1c2-d06adefc0861"/>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{refMessage2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="480" y="95" width="20" height="22" uuid="a8b68eaf-ca27-4d09-8336-2535f0d7f009">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[บาท]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="480" y="118" width="20" height="22" uuid="74499b80-1100-4871-a3dc-259c1cf0badf">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[บาท]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="480" y="173" width="20" height="22" uuid="ecf415a9-dac2-44d2-bc44-18c4b464a8d7">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[บาท]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" pattern="#,##0.00#;#,##0.00#-" isBlankWhenNull="true">
+				<reportElement x="350" y="95" width="130" height="22" uuid="f5049aac-ba50-44ff-8889-b68b7a2e98ca">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{amount1}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" pattern="#,##0.00#;#,##0.00#-" isBlankWhenNull="true">
+				<reportElement x="350" y="118" width="130" height="22" uuid="9709403b-b473-4374-98f9-771882ff9b5c">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{amount2}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" pattern="#,##0.00#;#,##0.00#-" isBlankWhenNull="true">
+				<reportElement x="350" y="173" width="130" height="22" uuid="0540166e-3f71-491f-b8e5-4a6c16d4a7ab">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{totalAmount}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="250" y="173" width="60" height="22" uuid="7bb64a53-7427-4ab6-adbb-bd1e0077a7e6">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[รวมเป็นเงิน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="93" y="140" width="257" height="22" uuid="5dbb18a8-0e53-4b98-8593-6bde857d0cd5">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(จะใช้หนังสือค้ำประกันธนาคารหรือพันธบัตรรัฐบาลก็ได้)]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="310" y="195" width="180" height="22" uuid="7b339a8c-1568-4f9f-8dfb-599bdbb8456d">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA["("+$P{totalBathText}+")"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="90" y="222" width="70" height="22" uuid="2c19e693-3188-49a4-87ca-c08eea2f2e3a">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ยืนราคาถึงวันที่]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="160" y="222" width="111" height="22" uuid="c0f8a587-491f-4b30-a2ef-8ca718c5b062">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{priceUpToDate}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="245" width="410" height="54" uuid="8c4a895f-db21-40da-86e2-c668d57bc0f6"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{refMessage3}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="95" width="300" height="22" uuid="822df5a7-a6b7-491e-99d6-870e918b7fc5"/>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{detailList1}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="50" y="117" width="300" height="22" uuid="88a8d668-04a6-4da2-9f29-6932462abc27"/>
+				<textElement verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{detailList2}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="171" splitType="Stretch">
+			<staticText>
+				<reportElement x="34" y="47" width="66" height="22" uuid="d63cf8a0-ad42-48ac-bb6b-2d3feb8a23fb"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[แผนกบริการ]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="34" y="67" width="180" height="22" uuid="3e4b56f8-d5fe-44ad-a4b6-c87b7db93cff">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaDistrict}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="34" y="84" width="309" height="22" uuid="f9faa47e-3650-4383-8d05-50795a1aaa01">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaDistAddress}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="60" y="106" width="90" height="22" uuid="d11afa3c-44c9-4f87-837c-dde81cd0f53b">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaDistTel}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="191" y="106" width="108" height="22" uuid="c535d238-d0e7-4ff1-ae04-38f3fb5e4578">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaDistFax}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="36" y="145" width="108" height="22" uuid="5bcd16ae-540d-4e35-96ce-226a562f32d2">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{zisId}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="289" y="11" width="100" height="22" uuid="dfcfc8e8-b0b6-4171-932e-4c514abda853">
+					<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ขอแสดงความนับถือ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="34" y="106" width="26" height="22" uuid="3d9d43c2-3ec5-4d62-9b58-37d81551290f"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[โทร.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="151" y="106" width="40" height="22" uuid="6170a5f7-c7d2-4e45-8fbb-b20dea2dca14"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[โทรสาร.]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

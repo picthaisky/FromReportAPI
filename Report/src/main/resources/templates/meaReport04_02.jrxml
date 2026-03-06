@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report04-02" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="53e2785f-ccaf-421b-847c-e7b04c587fb4">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<pageHeader>
+		<band height="31">
+			<staticText>
+				<reportElement x="264" y="3" width="33" height="25" uuid="99780fc9-f333-4d23-be95-d57c4454ca87"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๒]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="761" splitType="Stretch">
+			<staticText>
+				<reportElement x="76" y="151" width="404" height="27" uuid="3949eb50-003b-41d7-b18b-52aa14deb4e1"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑.๒ ข้อกำหนดทั่วไป ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="428" width="455" height="24" uuid="24560e57-16c0-4903-9eb2-f745ce94e965"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ผู้ซื้อจะต้องจัดให้มีการควบคุม การเชื่อมต่อ และการสื่อสาร ตามข้อกำหนดทางเทคนิคเพิ่มเติม]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="401" width="404" height="27" uuid="b547cf84-e0fb-4ced-944a-3658ec588120"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๑.๓ การควบคุม การเชื่อมต่อ และการสื่อสาร ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="524" width="456" height="25" uuid="fb5826e3-7d50-416e-8622-bdb06d7134db"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๒.๑ หากผู้ขายสงสัยว่าผู้ซื้อมีการใช้ไฟฟ้าในสถานีอัดประจุไฟฟ้าสําหรับวัตถุประสงค์อื่น ผู้ขายขอสงวนสิทธิ์]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="497" width="404" height="27" uuid="0b542b65-98ac-47dd-802e-6f4150af8339"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[๒. เงื่อนไขการซื้อขายไฟฟ้า และบทปรับกรณีผิดเงื่อนไขการซื้อขายไฟฟ้าฯ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="699" width="498" height="25" uuid="042fba4f-0a10-441c-8fd3-2b7d1e063b80"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[๑ รอบใบแจ้งค่าไฟฟ้าในเดือนที่ปฏิบัติไม่ได้
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="31" width="494" height="25" uuid="dfe6a74d-0ffa-4900-ac21-7220f779bd78"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๔) ข้อจำกัดทางเทคนิคของระบบจำหน่ายไฟฟ้า หมายถึง การเกิดข้อจำกัดต่อระบบจำหน่ายไฟฟ้าใน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="56" width="494" height="25" uuid="60bc7b37-8b22-4110-b63c-ee17b01f6019"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[หม้อแปลงจำหน่ายที่จ่ายไฟฟ้าแรงดัน ๒๓๐/๔๐๐ โวลต์ และในสายป้อนที่จ่ายไฟฟ้าแรงดัน ๑๒ และ ๒๔ เควี]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="81" width="494" height="25" uuid="64f9d68d-11b6-4b80-9127-dcedd82e80c6"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๕) ผู้บริหารสถานีอัดประจุไฟฟ้า (Operator) หมายถึง ผู้ดำเนินการบริหารจัดการสถานีอัดประจุ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="107" width="494" height="25" uuid="10ddde88-c192-4dee-a659-e47d2d00441c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ไฟฟ้าของผู้ซื้อ และสื่อสารกับผู้ขาย]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="178" width="494" height="25" uuid="044ef8e1-fcac-404d-a502-c216d84e0f07"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๑) ผู้ซื้อจะต้องดำเนินการขอใช้ไฟฟ้าใหม่และขอติดตั้งเครื่องวัดหน่วยไฟฟ้าหลักที่รับไฟฟ้าโดยตรงจากระบบ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="203" width="494" height="25" uuid="b6770676-4fd6-4488-8abe-8f1c8a5ec724"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[จำหน่ายของผู้ขาย เพื่อใช้ในการประกอบกิจการสถานีอัดประจุไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="228" width="494" height="25" uuid="6cecc506-4ea8-4a8b-838a-ae367ae95c50"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๒) ผู้ขายจะเป็นผู้พิจารณาความเหมาะสมของอุปกรณ์ไฟฟ้าสำหรับสถานีอัดประจุไฟฟ้าจากแบบขอใช้ไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="253" width="502" height="25" uuid="c0d7bc81-dd3c-4dce-897d-08c206da62b6"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[สำหรับสถานีอัดประจุไฟฟ้าโดยการออกแบบและติดตั้งให้เป็นไปตามข้อกำหนดทางเทคนิคเพิ่มเติมตามที่ผู้ขายประกาศใช้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="278" width="494" height="25" uuid="3b13b8c2-78fa-44ad-8745-60db7eff340a"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[	๓) การดำเนินการตามบันทึกข้อตกลงเพิ่มเติมแก้ไข สัญญาฯ ฉบับนี้ มีไว้สำหรับผู้ซื้อที่ประสงค์จะใช้ อัตราค่า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="303" width="494" height="25" uuid="7ee94a6e-cf3c-4e40-bc1f-87ab7f5ded54"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[บริการสำหรับสถานีอัดประจุไฟฟ้าเงื่อนไขการบริหารจัดการแบบ Low Priority ที่คณะกรรมการกำกับ ไฟฟ้าของผู้ซื้อ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="328" width="494" height="25" uuid="e4c387b8-dd25-4c9c-8b7e-8df64d304d4e"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ และสื่อสารกับผู้ขาย กิจการพลังงานพิจารณาให้ความเห็นชอบและผู้ขายประกาศใช้อยู่ในขณะนั้นๆ ซึ่งมีกำหนดให้ใช้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="353" width="494" height="25" uuid="00fc7ed9-1d1c-49e7-8877-fffc9e02a4ac"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="false"/>
+				</textElement>
+				<text><![CDATA[เป็นระยะเวลา ไม่เกิน ๒ ปี หรือจนกว่าจะมีประกาศโครงสร้างอัตราค่าไฟฟ้าใหม่
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="549" width="498" height="25" uuid="ed21648c-4112-4da6-bb56-d95df6eeabe2"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[เข้าตรวจสอบ ณ สถานีอัดประจุไฟฟ้านั้นๆ หากตรวจพบว่ามีการใช้ไฟฟ้าสําหรับวัตถุประสงค์อื่น ผู้ขายจะคิดค่าไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="574" width="498" height="25" uuid="05ae3822-5417-42d6-9637-eadfab0e566e"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ตามโครงสร้างอัตราค่าไฟฟ้าปัจจุบัน ประเภท ๒.๒ กิจการขนาดเล็ก อัตราตามช่วงเวลาของการใช้]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="599" width="498" height="25" uuid="98517bc7-2023-4ed4-a3dd-9f0acc7d7023"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[(Time Of Use Tariff : TOU Tariff) เป็นจำนวน ๑ รอบใบแจ้งค่าไฟฟ้าในเดือนนั้นพร้อมค่าปรับ ย้อนหลังนับตั้งแต่]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="624" width="498" height="25" uuid="fe9ceb8c-59c8-4238-b10d-c86e8c323883"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[วันที่ตรวจพบ การกระทำผิด และยกเลิกบันทึกข้อตกลงเพิ่มเติมแก้ไข สัญญาฯ ในเดือนถัดไป]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="649" width="498" height="25" uuid="7d71ad7a-fbf1-4bad-868c-0d75c947d827"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[	๒.๒ หากผู้ซื้อไม่ปฎิบัติตาม ข้อ ๑.๓ ผู้ขายจะคิดค่าไฟฟ้าตามโครงสร้างอัตราค่าไฟฟ้าปัจจุบัน ประเภท]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="674" width="498" height="25" uuid="05f69393-b8c9-40d1-8465-5c1e88406b97"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ ๒.๒ กิจการขนาดเล็ก อัตราตามช่วงเวลาของการใช้ (Time Of Use Tariff : TOU Tariff) เป็นจำนวน ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="36" y="452" width="496" height="24" uuid="0dc86f2c-4a67-48c2-b5e7-822503ad318e"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16"/>
+				</textElement>
+				<text><![CDATA[ตามที่ผู้ขายประกาศใช้]]></text>
+			</staticText>
+		</band>
+	</detail>
+</jasperReport>

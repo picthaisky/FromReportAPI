@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.6.final using JasperReports Library version 6.20.6-5c96b6aa8a39ac1dc6b6bea4b81168e16dd39231  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="meaReport01" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="407cbbb2-d43c-4ec6-8cb2-d2a26720e052">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="Dataset1" uuid="ea5c2703-b0e5-4d3d-9606-c7c5318bfb0c">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+		<queryString>
+			<![CDATA[]]>
+		</queryString>
+		<field name="itemDes" class="java.lang.String"/>
+		<field name="lgAmount" class="java.lang.String"/>
+	</subDataset>
+	<parameter name="dataSetReport1-01" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="dataSetReport1-02" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="refNo" class="java.lang.String"/>
+	<parameter name="contractAcc" class="java.lang.String"/>
+	<parameter name="meterNo" class="java.lang.String"/>
+	<parameter name="applicantName" class="java.lang.String"/>
+	<parameter name="cusAddress" class="java.lang.String"/>
+	<parameter name="premiseInstall" class="java.lang.String"/>
+	<parameter name="serviceType" class="java.lang.String"/>
+	<parameter name="effectiveDate" class="java.lang.String"/>
+	<parameter name="notificationNo" class="java.lang.String"/>
+	<parameter name="totalBathText" class="java.lang.String"/>
+	<parameter name="lgAmount" class="java.lang.String"/>
+	<parameter name="underValue" class="java.lang.String"/>
+	<parameter name="maturityDate" class="java.lang.String"/>
+	<parameter name="requesterName" class="java.lang.String"/>
+	<parameter name="requesterTaxID" class="java.lang.String"/>
+	<parameter name="money01" class="java.lang.String"/>
+	<parameter name="money02" class="java.lang.String"/>
+	<parameter name="dateAt" class="java.lang.String"/>
+	<parameter name="meaArea" class="java.lang.String"/>
+	<parameter name="tel01" class="java.lang.String"/>
+	<parameter name="tel02" class="java.lang.String"/>
+	<parameter name="lgDescription4" class="java.lang.String"/>
+	<parameter name="Logo" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="15"/>
+	</title>
+	<pageHeader>
+		<band height="272" splitType="Stretch">
+			<staticText>
+				<reportElement x="337" y="3" width="207" height="70" uuid="f55defb1-7f4c-4d12-9d84-460e584cb8ba"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<text><![CDATA[การไฟฟ้านครหลวง
+อาคารวัฒนวิภาส เลขที่ 1192 ถนนพระรามที่ 4
+แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110
+เลขประจำตัวผู้เสียภาษี 0994000165200]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="181" y="89" width="198" height="26" uuid="a4b5778a-ca70-4972-8f18-152289ec9315"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[หนังสือแจ้งให้วางหลักประกันการใช้ไฟฟ้า]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="136" width="112" height="20" uuid="b5630ae3-fad6-48ac-b260-d1985f9de45b"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[เลขอ้างอิงการขอใช้บริการ :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="157" width="77" height="20" uuid="6f26c9bc-dc60-45b7-b8cb-07e72f97c3d5">
+					<property name="com.jaspersoft.studio.unit.y" value="cm"/>
+				</reportElement>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[บัญชีแสดงสัญญา :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="190" y="157" width="58" height="20" uuid="c12cc717-61bd-4d21-b15c-d75877e0c8a7"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[รหัสเครื่องวัดฯ ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="201" width="31" height="20" uuid="dfc15400-cc63-401b-a4dd-2974aa09b7bb"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ที่อยู่  : ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="223" width="72" height="20" uuid="f50d0c93-a83f-4b20-a6b5-f54c4b77ff70"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[สถานที่ใช้ไฟฟ้า  :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="245" width="87" height="20" uuid="be9c50b2-7455-4b33-9f1b-9d37a614e556"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ประเภทการใช้ไฟฟ้า :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="38" y="179" width="58" height="20" uuid="e7adfddc-fc4f-4ef2-bc7d-7517143d92a7"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ชื่อผู้ใช้ไฟฟ้า : ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="399" y="136" width="30" height="20" uuid="f324c21f-e41d-4752-aab1-6977885b5a73"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[วันที่ :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="399" y="157" width="37" height="20" uuid="936f78b4-0aa9-40e6-92ae-b772b557718a"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[เลขรับ :]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="150" y="136" width="101" height="20" uuid="44db5cea-05f5-4da7-9096-137687bdf558"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{refNo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="248" y="157" width="100" height="20" uuid="bdfb7fa0-3656-479e-bcdc-f7247cbfa634"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meterNo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="115" y="157" width="75" height="20" uuid="3fe31497-91c1-4260-ada8-c717e0a19648"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{contractAcc}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="429" y="136" width="112" height="20" uuid="1afb517e-a977-4bba-8ab5-79d4f2ec9831"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{effectiveDate}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="436" y="157" width="105" height="20" uuid="beb861fd-0889-4557-9dbc-cc716f2d5fd9"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{notificationNo}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="96" y="179" width="185" height="20" uuid="e96b5705-d39d-4080-90c1-475f87704a8c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{applicantName}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="69" y="201" width="472" height="20" uuid="25e8b773-132f-4a71-ab01-75126899e823"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{cusAddress}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="110" y="223" width="430" height="20" uuid="44dceb6b-5898-4697-bc54-6f638ddc3ce7"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{premiseInstall}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="125" y="245" width="354" height="20" uuid="7ce7d7a1-0377-4f66-a733-6eb08a72d8c4"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{serviceType}]]></textFieldExpression>
+			</textField>
+			<image>
+				<reportElement x="22" y="2" width="186" height="71" uuid="74685d33-3a02-4c21-afb4-aaec34de42ea"/>
+				<imageExpression><![CDATA[$P{Logo}]]></imageExpression>
+			</image>
+		</band>
+	</pageHeader>
+	<detail>
+		<band height="295" splitType="Stretch">
+			<rectangle>
+				<reportElement x="21" y="111" width="9" height="9" uuid="3f35c7e0-10ac-492b-b670-d263f583d41f"/>
+			</rectangle>
+			<componentElement>
+				<reportElement x="19" y="3" width="524" height="60" uuid="0d6a36e4-3ab9-4859-b9e4-86cb0a6ed4ce">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+					<property name="com.jaspersoft.studio.components.autoresize.proportional" value="true"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="Dataset1" uuid="3c570039-fb4f-4647-9053-98eb3c6ec79b">
+						<dataSourceExpression><![CDATA[$P{dataSetReport1-01}]]></dataSourceExpression>
+					</datasetRun>
+					<jr:column width="403" uuid="1bba0647-1392-4187-8610-e9e7bef32d49">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<box>
+								<pen lineWidth="0.25" lineStyle="Dotted"/>
+								<topPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<leftPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<bottomPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<rightPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+							</box>
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="403" height="30" uuid="9e31c1bd-79ec-4794-8764-bc5d18246d90"/>
+								<box>
+									<pen lineStyle="Dotted"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+								</textElement>
+								<text><![CDATA[รายการ]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<box>
+								<pen lineWidth="0.25" lineStyle="Dotted"/>
+								<topPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<leftPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<bottomPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<rightPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+							</box>
+							<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+								<reportElement x="0" y="0" width="403" height="30" uuid="2fb59091-55a0-4f7f-8132-614ecf3c318f">
+									<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+								</reportElement>
+								<box>
+									<pen lineWidth="0.25" lineStyle="Dotted"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
+									<font fontName="TH SarabunPSK" size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{itemDes}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="121" uuid="b6a079dc-4162-4631-977b-aeb20410b389">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<box>
+								<pen lineWidth="0.25" lineStyle="Dotted"/>
+								<topPen lineWidth="0.5" lineStyle="Dotted" lineColor="#000000"/>
+								<leftPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<bottomPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<rightPen lineWidth="0.5" lineStyle="Dotted" lineColor="#000000"/>
+							</box>
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="121" height="30" uuid="f9680856-30f9-4b61-a71d-c35d21898c43"/>
+								<box>
+									<pen lineWidth="0.25" lineStyle="Dotted"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+								</textElement>
+								<text><![CDATA[จำนวนเงิน]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<box>
+								<pen lineWidth="0.25" lineStyle="Dotted"/>
+								<topPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<leftPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<bottomPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+								<rightPen lineWidth="0.25" lineStyle="Dotted" lineColor="#000000"/>
+							</box>
+							<textField textAdjust="StretchHeight" pattern="#,##0.00#;#,##0.00#-" isBlankWhenNull="true">
+								<reportElement x="0" y="0" width="121" height="30" uuid="746f5a59-a0d4-4c34-abae-a78e76d123ac">
+									<property name="com.jaspersoft.studio.unit.height" value="cm"/>
+								</reportElement>
+								<box>
+									<pen lineWidth="0.25" lineStyle="Dotted"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+									<font fontName="TH SarabunPSK" size="14"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{lgAmount}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+			<staticText>
+				<reportElement x="32" y="106" width="283" height="20" uuid="607c32a4-fe2c-44b2-98de-ab040f7763da"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ต้องการวางหลักประกันการใช้ไฟฟ้าเป็นหนังสือสัญญาค้ำประกันฯ จำนวนเงิน ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="378" y="106" width="20" height="20" uuid="70b09740-b99d-4081-8d2e-9965706111d4"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[บาท]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="313" y="106" width="65" height="20" uuid="d023d952-0f68-44fc-8987-1a2e3dd85786"/>
+				<textElement textAlignment="Left" verticalAlignment="Bottom">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[..............................]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="315" y="105" width="63" height="20" uuid="73ce9793-9d2a-4acc-8f61-f2fbbd4c1ae0"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{lgAmount}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="37" y="132" width="51" height="20" uuid="f75f2ab9-f6b1-4424-8b44-b46bf488455b"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ครบอายุวันที่]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="88" y="132" width="102" height="20" uuid="275ba4ba-964e-4d72-b22e-230e70d4fb5c"/>
+				<textElement textAlignment="Left" verticalAlignment="Bottom">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[..............................................]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="90" y="132" width="91" height="20" uuid="63dcd5db-e31a-4bfa-9345-3b7147150cb3"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{maturityDate}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="19" y="158" width="522" height="127" uuid="6f383be7-c914-4c5f-b321-b544f586f6a5"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="19" y="158" width="522" height="30" uuid="cf1692ea-cc8d-4de9-8cf6-24029c7c38ee"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="19" y="188" width="522" height="29" uuid="7eef2a5e-deb0-4876-9317-184e0294457a"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="19" y="158" width="121" height="30" uuid="e2863e21-de51-4e5c-9ff6-6a73589861d6"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="19" y="188" width="121" height="38" uuid="c66b200b-1e9a-4233-a437-14d977c29816"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="140" y="188" width="142" height="38" uuid="0e58806b-b768-48ba-8198-70fb85cdddc7"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="282" y="188" width="259" height="38" uuid="41fd99fb-3224-4cb0-9ff5-9c1e8a9c37c1"/>
+				<graphicElement>
+					<pen lineStyle="Dotted" lineColor="#C2C2C2"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="146" y="169" width="9" height="9" uuid="6b8a85e9-140c-4549-9a59-bd33d3284e81"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="324" y="169" width="9" height="9" uuid="ce452d84-b14f-4cc4-8618-9cb8d6c18556"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="336" y="163" width="202" height="20" uuid="1bd1ac9c-fcfc-4add-a21e-537beadb8224"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ค้ำประกันรูปแบบอิเล็กทรอนิกส์ (e-LG : Blockchain)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="158" y="163" width="143" height="20" uuid="efce1ce0-c42e-4328-b27f-bc647820f6ef"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ค้ำประกันรูปแบบกระดาษ (Paper LG)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="23" y="163" width="114" height="20" uuid="90d516c7-9e21-4313-9f74-3f936c35d18b"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[รูปแบบค้ำประกัน (LG Type)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="22" y="196" width="114" height="20" uuid="4031dec7-4f57-4778-a0f4-f1f5d08d0b93"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ผู้ขอทำหนังสือ (Requester) ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="284" y="189" width="152" height="36" uuid="ea2302e1-3da0-4ece-8e19-beb7531d5471"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[เลขประจำตัวผู้เสียภาษีของผู้ขอทำหนังสือ (Requester TAX ID)]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="142" y="198" width="139" height="16" forecolor="#000000" uuid="eb4ef13f-06e6-4d67-9a45-d4636e2702fa"/>
+				<textElement textAlignment="Center" verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{requesterName}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="395" y="206" width="139" height="16" forecolor="#000000" uuid="9b3c9645-499e-4d73-9654-3b0a5b73ed18"/>
+				<textElement textAlignment="Center" verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{requesterTaxID}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="22" y="228" width="408" height="16" uuid="26b07c63-9f8e-4535-b1f1-225f1f97b320"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="12" isBold="false"/>
+				</textElement>
+				<text><![CDATA[*หมายเหตุสำหรับธนาคาร : กรณีหลักประกันการใช้ไฟฟ้าแบบมีกำหนดเวลา (มีวันหมดอายุ) โปรดใช้ฟอร์ม MEA_UTL_001_TH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="99" y="245" width="331" height="16" uuid="a2664a76-9b8d-467c-9137-76d38c64532b"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="12" isBold="false"/>
+				</textElement>
+				<text><![CDATA[กรณีหลักประกันการใช้ไฟฟ้าแบบไม่มีกำหนดเวลา (ไม่มีวันหมดอายุ) โปรดใช้ฟอร์ม MEA_UTL_002_TH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="99" y="262" width="370" height="16" uuid="91453dd1-35b4-4711-abe7-578ebba076f6"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="12" isBold="false"/>
+				</textElement>
+				<text><![CDATA[กรณีวางหลักประกันหนังสือสัญญาค้ำประกันฉบับใหม่ ขอให้ธนาคารสร้างหนังสือสัญญาค้ำประกันฯ โดยใช้เลขที่อ้างอิง]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="469" y="262" width="69" height="16" forecolor="#000000" uuid="eaaa2048-d7a5-4d33-bf3c-6b88977a82b7"/>
+				<textElement textAlignment="Center" verticalAlignment="Top" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{lgDescription4}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="398" y="106" width="146" height="20" uuid="083ee2db-a0ba-4bb6-ba51-bca8388e13a5"/>
+				<textElement textAlignment="Left" verticalAlignment="Bottom">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(..............................................................)]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="399" y="107" width="143" height="18" forecolor="#01010A" uuid="af066cdb-d13c-4da8-809f-194e61c3d49b"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{underValue}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="281" y="65" width="261" height="24" forecolor="#01010A" uuid="b6ab63c0-4133-4dc4-9f2c-bcdd02581b6c"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["("+$P{totalBathText}+")"]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="193" splitType="Stretch">
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="39" y="45" width="67" height="16" forecolor="#000000" uuid="357406c0-09fd-4620-b2f6-f0b92c074e26"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{money01}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="87" y="61" width="98" height="16" forecolor="#000000" uuid="d1d02fe5-4127-45f0-bc30-0a84ea024c57"/>
+				<textElement textAlignment="Center" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{dateAt}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="390" y="93" width="150" height="16" forecolor="#000000" uuid="a4887f9b-418b-4624-9bae-3b609861b6b5"/>
+				<textElement textAlignment="Left" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{meaArea}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="119" y="162" width="62" height="16" forecolor="#000000" uuid="3fdcc30a-019d-4d93-bd03-69092c51f23c"/>
+				<textElement textAlignment="Left" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{tel01}+","]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="182" y="162" width="84" height="16" forecolor="#000000" uuid="bc206822-82f7-496e-a3d7-c8d75af41d83"/>
+				<textElement textAlignment="Left" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{tel02}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="62" y="13" width="479" height="16" uuid="67692c37-a836-4191-b84c-636bc00f2c79"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ทั้งนี้ การไฟฟ้านครหลวง ยินดีรับหลักประกันการใช้ไฟฟ้าที่เป็นเงินสด พันธบัตรรัฐบาล หรือรัฐวิสาหกิจ หนังสือสัญญาค้ำประกันของ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="29" width="502" height="16" uuid="919f40aa-e96d-4488-b1bf-dba0710a4b7f"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ธนาคาร บรรษัทเงินทุนอุตสาหกรรมแห่งประเทศไทย บริษัทเงินทุนและบริษัทเงินทุนหลักทรัพย์ โปรดนำหลักประกันการใช้ไฟฟ้าในวงเงิน]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="208" y="45" width="333" height="16" uuid="c0e425d8-ed05-443d-8925-83a9a3588bdd"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ไปวางที่แผนกหลักประกันการใช้ไฟฟ้า การไฟฟ้านครหลวงเขตหรือสาขาย่อย ที่ท่านสะดวก]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="185" y="61" width="356" height="16" uuid="cd0cdf8c-3a25-48ba-a572-07674837d659"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[หรือ หากท่านต้องการวางหลักประกันเป็นหนังสือสัญญาค้ำประกันโปรดนำเอกสารฉบับนี้ไปติดต่อ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="77" width="502" height="16" uuid="9224af37-44e8-43fc-88d2-aec2eed85a84"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ธนาคาร และเพื่อความสะดวกรวดเร็วสามารถเลือกใช้ การค้ำประกันในรูปแบบอิเล็กทรอนิกส์ (e-LG on Blockchain)  หากประสงค์จะ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="93" width="351" height="16" uuid="28ae4226-8036-4614-aff6-e19113e2c87e"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ขอทราบรายละเอียดเพิ่มเติมโปรดติดต่อแผนกหลักประกันการใช้ไฟฟ้าการไฟฟ้านครหลวง เขต]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="146" width="270" height="16" uuid="c3d36094-ef52-4cb0-a278-7706aa94b442"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[เพื่อความสะดวกรวดเร็วในการขอรับบริการโปรดนำเอกสารฉบับนี้ไปด้วย]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="162" width="80" height="16" uuid="9369adac-1d34-4dac-b097-a737ae396234"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[สอบถามเพิ่มเติม โทร.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="39" y="61" width="48" height="16" uuid="063dfea6-2e92-45ef-87c3-e6cacfd707f6"/>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[ภายในวันที่ ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="106" y="45" width="19" height="16" uuid="22642d42-f601-4ef7-9a35-e86cb566f247"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<text><![CDATA[บาท]]></text>
+			</staticText>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement x="125" y="45" width="84" height="16" forecolor="#000000" uuid="e2045671-a420-41b8-ad06-9871e87d00e5"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="styled">
+					<font fontName="TH SarabunPSK" size="14" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{money02}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnFooter>
+</jasperReport>
